@@ -1,0 +1,20 @@
+{
+  "defaultLocale": "en",
+  "locales": ["en", "bn"],
+  "siteUrl": "https://www.example.com",
+  "logo": { "mark": "YB" },
+  "contact": {
+    "phone": "",
+    "whatsappNumber": "",
+    "email": "",
+    "addressVerified": false,
+    "mapEmbedUrl": ""
+  },
+  "social": [
+    { "platform": "facebook", "label": "Facebook", "url": "" },
+    { "platform": "instagram", "label": "Instagram", "url": "" },
+    { "platform": "youtube", "label": "YouTube", "url": "" }
+  ],
+  "currency": { "code": "BDT", "symbol": "৳" },
+  "ogImage": "https://images.pexels.com/photos/14696345/pexels-photo-14696345.jpeg?auto=compress&cs=tinysrgb&w=1600"
+}

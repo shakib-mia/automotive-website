@@ -1,0 +1,66 @@
+{
+  "hero": {
+    "eyebrow": "Services",
+    "title": "Support at every step of the journey.",
+    "description": "From choosing a vehicle to life after purchase, here is how we could help."
+  },
+  "notice": "These are illustrative sample services and are not confirmed business offerings. Edit them in src/data/en/services.json.",
+  "items": [
+    {
+      "id": "buying",
+      "icon": "key-round",
+      "title": "Vehicle Buying Assistance",
+      "description": "Help shortlisting vehicles that match your budget, needs and preferences.",
+      "points": ["Budget and needs discussion", "Shortlist of suitable vehicles", "Comparison of options"]
+    },
+    {
+      "id": "selling",
+      "icon": "handshake",
+      "title": "Vehicle Selling Assistance",
+      "description": "Guidance on presenting and listing your vehicle for sale.",
+      "points": ["Listing guidance", "Presentation tips", "Enquiry handling"]
+    },
+    {
+      "id": "inspection",
+      "icon": "clipboard-check",
+      "title": "Vehicle Inspection",
+      "description": "A structured checklist-based review of a vehicle's condition.",
+      "points": ["Exterior and interior check", "Mechanical overview", "Written summary"]
+    },
+    {
+      "id": "documentation",
+      "icon": "file-text",
+      "title": "Documentation Assistance",
+      "description": "Guidance on the paperwork commonly involved in a vehicle transfer.",
+      "points": ["Document checklist", "Process guidance", "Questions answered"]
+    },
+    {
+      "id": "consultation",
+      "icon": "headset",
+      "title": "Vehicle Consultation",
+      "description": "Talk through options, running costs and suitability with a team member.",
+      "points": ["One-to-one conversation", "Fuel type and body style advice", "Ownership considerations"]
+    },
+    {
+      "id": "after-sales",
+      "icon": "wrench",
+      "title": "After-Sales Support",
+      "description": "Continued support and answers after your purchase.",
+      "points": ["Follow-up questions", "Service guidance", "Contact for assistance"]
+    }
+  ],
+  "process": {
+    "title": "How it works",
+    "steps": [
+      { "title": "Tell us what you need", "description": "Send a message or inquiry describing your situation." },
+      { "title": "We respond", "description": "A team member replies with next steps." },
+      { "title": "Move forward together", "description": "Proceed at your own pace with clear information." }
+    ]
+  },
+  "cta": {
+    "title": "Not sure which service you need?",
+    "description": "Tell us about your situation and we will point you in the right direction.",
+    "primary": { "label": "Contact us", "href": "/contact" },
+    "secondary": { "label": "Browse vehicles", "href": "/vehicles" }
+  }
+}

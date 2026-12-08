@@ -1,0 +1,138 @@
+{
+  "page": {
+    "eyebrow": "ইনভেন্টরি",
+    "title": "আমাদের গাড়ির তালিকা দেখুন",
+    "description": "ব্র্যান্ড বা মডেল দিয়ে খুঁজুন, তারপর দাম, বছর, জ্বালানির ধরন, ট্রান্সমিশন ও অবস্থা অনুযায়ী তালিকা ছোট করুন।",
+    "sampleNotice": "এখানে দেখানো সব গাড়ি নমুনা তালিকা; দাম, স্পেসিফিকেশন ও ছবি কাল্পনিক। এগুলো নিশ্চিত স্টক নয়।"
+  },
+  "filters": {
+    "title": "ফিল্টার",
+    "open": "ফিল্টার",
+    "close": "ফিল্টার বন্ধ করুন",
+    "searchLabel": "গাড়ি খুঁজুন",
+    "searchPlaceholder": "ব্র্যান্ড বা মডেল দিয়ে খুঁজুন",
+    "brand": "ব্র্যান্ড",
+    "price": "দামের সীমা (৳)",
+    "priceMin": "সর্বনিম্ন দাম",
+    "priceMax": "সর্বোচ্চ দাম",
+    "year": "উৎপাদন সাল",
+    "yearFrom": "থেকে",
+    "yearTo": "পর্যন্ত",
+    "fuelType": "জ্বালানির ধরন",
+    "transmission": "ট্রান্সমিশন",
+    "condition": "অবস্থা",
+    "any": "যেকোনো",
+    "clear": "ফিল্টার মুছুন",
+    "showResults": "{count}টি ফলাফল দেখুন",
+    "sortLabel": "সাজান"
+  },
+  "sort": {
+    "newest": "সর্বশেষ আগে",
+    "priceAsc": "দাম: কম থেকে বেশি",
+    "priceDesc": "দাম: বেশি থেকে কম"
+  },
+  "results": {
+    "one": "{count}টি গাড়ি পাওয়া গেছে",
+    "other": "{count}টি গাড়ি পাওয়া গেছে",
+    "activeFilters": "{count}টি সক্রিয়"
+  },
+  "empty": {
+    "title": "আপনার অনুসন্ধানের সাথে কোনো গাড়ি মেলেনি",
+    "description": "একটি ফিল্টার সরিয়ে দেখুন, দামের সীমা বাড়ান, অথবা অন্য ব্র্যান্ড বা মডেল খুঁজুন।",
+    "action": "সব ফিল্টার মুছুন"
+  },
+  "enums": {
+    "fuelType": {
+      "petrol": "পেট্রোল",
+      "octane": "অকটেন",
+      "diesel": "ডিজেল",
+      "hybrid": "হাইব্রিড",
+      "cng": "সিএনজি",
+      "electric": "ইলেকট্রিক"
+    },
+    "transmission": { "automatic": "অটোমেটিক", "manual": "ম্যানুয়াল" },
+    "condition": { "new": "নতুন", "used": "ব্যবহৃত", "reconditioned": "রিকন্ডিশন্ড" },
+    "bodyType": {
+      "sedan": "সেডান",
+      "hatchback": "হ্যাচব্যাক",
+      "suv": "এসইউভি",
+      "pickup": "পিকআপ",
+      "microbus": "মাইক্রোবাস"
+    },
+    "color": {
+      "white": "সাদা",
+      "black": "কালো",
+      "silver": "রুপালি",
+      "grey": "ধূসর",
+      "blue": "নীল",
+      "green": "সবুজ",
+      "red": "লাল"
+    }
+  },
+  "brands": {
+    "Toyota": "টয়োটা",
+    "Honda": "হোন্ডা",
+    "Mitsubishi": "মিতসুবিশি",
+    "Nissan": "নিসান",
+    "Suzuki": "সুজুকি",
+    "Kia": "কিয়া",
+    "Hyundai": "হুন্ডাই",
+    "Mercedes-Benz": "মার্সিডিজ-বেনজ"
+  },
+  "specLabels": {
+    "power": "ক্ষমতা",
+    "drivetrain": "ড্রাইভট্রেন",
+    "seats": "আসন সংখ্যা",
+    "fuelEconomy": "জ্বালানি সাশ্রয়"
+  },
+  "featureLabels": {
+    "abs": "অ্যান্টি-লক ব্রেকিং (এবিএস)",
+    "airbags": "এয়ারব্যাগ",
+    "reverse-camera": "রিভার্স ক্যামেরা",
+    "air-conditioning": "এয়ার কন্ডিশনিং",
+    "power-windows": "পাওয়ার উইন্ডো",
+    "keyless-entry": "কিলেস এন্ট্রি",
+    "touchscreen": "টাচস্ক্রিন ইনফোটেইনমেন্ট",
+    "cruise-control": "ক্রুজ কন্ট্রোল",
+    "sunroof": "সানরুফ",
+    "hybrid-system": "হাইব্রিড সিস্টেম",
+    "led-headlights": "এলইডি হেডলাইট",
+    "leather-seats": "লেদার সিট",
+    "four-wheel-drive": "ফোর-হুইল ড্রাইভ"
+  },
+  "card": { "featured": "বিশেষ", "sample": "নমুনা", "km": "কি.মি.", "cc": "সিসি" },
+  "detail": {
+    "labels": {
+      "price": "দাম",
+      "manufacturingYear": "উৎপাদন সাল",
+      "modelYear": "মডেল সাল",
+      "mileage": "চলেছে",
+      "engineCapacity": "ইঞ্জিন ক্ষমতা",
+      "fuelType": "জ্বালানির ধরন",
+      "transmission": "ট্রান্সমিশন",
+      "condition": "অবস্থা",
+      "exteriorColor": "বাহ্যিক রং",
+      "bodyType": "বডি টাইপ"
+    },
+    "overview": "সংক্ষিপ্ত বিবরণ",
+    "specifications": "প্রযুক্তিগত স্পেসিফিকেশন",
+    "features": "ফিচার",
+    "gallery": "গাড়ির ছবি",
+    "galleryPrev": "আগের ছবি",
+    "galleryNext": "পরের ছবি",
+    "galleryThumb": "{number} নম্বর ছবি দেখুন",
+    "related": "সংশ্লিষ্ট গাড়ি",
+    "relatedDescription": "একই নমুনা ইনভেন্টরির অনুরূপ গাড়ি।",
+    "imageNotice": "ছবিগুলো উদাহরণস্বরূপ স্টক ছবি; এই নির্দিষ্ট গাড়ির ছবি নাও হতে পারে।",
+    "sampleNotice": "নমুনা তালিকা — দাম, স্পেসিফিকেশন ও প্রাপ্যতা কাল্পনিক এবং নিশ্চিত নয়।",
+    "inquiry": {
+      "title": "এই গাড়িটি নিয়ে আগ্রহী?",
+      "description": "আমাদের কাছে অনুসন্ধান পাঠান; প্রকৃত স্টকের তথ্য থাকলে আমরা নিশ্চিত বিবরণসহ উত্তর দেব।",
+      "button": "অনুসন্ধান পাঠান",
+      "whatsapp": "হোয়াটসঅ্যাপে জানুন",
+      "phone": "ফোন"
+    },
+    "whatsappMessage": "আসসালামু আলাইকুম, আমি {vehicle} ({year}) গাড়িটি সম্পর্কে জানতে চাই, যার তালিকাভুক্ত দাম {price}। লিংক: {url}",
+    "imageAlt": "{title} — ছবি {number} (উদাহরণস্বরূপ)"
+  }
+}

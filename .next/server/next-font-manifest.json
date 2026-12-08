@@ -1,0 +1,17 @@
+{
+  "app": {
+    "[project]/src/app/[locale]/[...rest]/page": [],
+    "[project]/src/app/[locale]/about/page": [],
+    "[project]/src/app/[locale]/contact/page": [],
+    "[project]/src/app/[locale]/faq/page": [],
+    "[project]/src/app/[locale]/page": [],
+    "[project]/src/app/[locale]/privacy-policy/page": [],
+    "[project]/src/app/[locale]/services/page": [],
+    "[project]/src/app/[locale]/terms/page": [],
+    "[project]/src/app/[locale]/vehicles/[slug]/page": [],
+    "[project]/src/app/[locale]/vehicles/page": []
+  },
+  "appUsingSizeAdjust": true,
+  "pages": {},
+  "pagesUsingSizeAdjust": false
+}

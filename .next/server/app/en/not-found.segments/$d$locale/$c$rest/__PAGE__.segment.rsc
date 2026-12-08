@@ -1,0 +1,25 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+c:I[97367,["$4"],"OutletBoundary"]
+d:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$4"],"$10"]
+12:"MetadataBoundary"
+13:I[97367,["$4"],"$12"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":["$Lb",null,["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":null,"s":"$9"}}]]
+2:[["children",{"s":{"n":"rest","t":"c","k":"not-found","s":["about","contact","faq","privacy-policy","services","terms","vehicles"]},"h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"en","s":["api"]},"h":52,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":88,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Your Brand Motors — Premium automotive showroom"}],["$","meta","1",{"name":"description","content":"A bilingual automotive showroom website for Bangladesh. Business name, contact details and inventory shown here are editable placeholders."}],["$","link","2",{"rel":"canonical","href":"https://www.example.com/en"}],["$","link","3",{"rel":"alternate","hrefLang":"en","href":"https://www.example.com/en"}],["$","link","4",{"rel":"alternate","hrefLang":"bn","href":"https://www.example.com/bn"}],["$","link","5",{"rel":"alternate","hrefLang":"x-default","href":"https://www.example.com/en"}],["$","meta","6",{"property":"og:title","content":"Your Brand Motors — Premium automotive showroom"}],["$","meta","7",{"property":"og:description","content":"A bilingual automotive showroom website for Bangladesh. Business name, contact details and inventory shown here are editable placeholders."}],["$","meta","8",{"property":"og:url","content":"https://www.example.com/en"}],["$","meta","9",{"property":"og:site_name","content":"Your Brand Motors"}],["$","meta","10",{"property":"og:locale","content":"en_BD"}],["$","meta","11",{"property":"og:image","content":"https://images.pexels.com/photos/14696345/pexels-photo-14696345.jpeg?auto=compress&cs=tinysrgb&w=1600"}],["$","meta","12",{"property":"og:image:alt","content":"Showroom-quality car under studio lighting"}],["$","meta","13",{"property":"og:locale:alternate","content":"bn_BD"}],["$","meta","14",{"property":"og:type","content":"website"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Your Brand Motors — Premium automotive showroom"}],["$","meta","17",{"name":"twitter:description","content":"A bilingual automotive showroom website for Bangladesh. Business name, contact details and inventory shown here are editable placeholders."}],["$","meta","18",{"name":"twitter:image","content":"https://images.pexels.com/photos/14696345/pexels-photo-14696345.jpeg?auto=compress&cs=tinysrgb&w=1600"}],["$","meta","19",{"name":"twitter:image:alt","content":"Showroom-quality car under studio lighting"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@14","v":null,"s":"$9"}},"u":"$@15","b":"iSJsdulKBbyPs5eF9U6sD"}
+b:E{"digest":"NEXT_HTTP_ERROR_FALLBACK;404"}
+e:null
+15:true
+9:300
+9:C
+7:"$undefined"
+14:"$undefined"
+f:"$undefined"

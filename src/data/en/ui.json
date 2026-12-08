@@ -1,0 +1,39 @@
+{
+  "skipToContent": "Skip to main content",
+  "menu": { "open": "Open menu", "close": "Close menu", "label": "Main navigation" },
+  "language": { "label": "Language", "en": "English", "bn": "বাংলা", "switchTo": "Switch language to {language}" },
+  "breadcrumbs": { "label": "Breadcrumb", "home": "Home" },
+  "cta": {
+    "browseVehicles": "Browse vehicles",
+    "contactUs": "Contact us",
+    "viewDetails": "View details",
+    "viewAllVehicles": "View all vehicles",
+    "viewAllFaq": "See all questions",
+    "viewAllServices": "All services",
+    "sendInquiry": "Send inquiry",
+    "whatsapp": "WhatsApp",
+    "callUs": "Call us",
+    "returnHome": "Return home",
+    "backToVehicles": "Back to vehicles"
+  },
+  "common": {
+    "featured": "Featured",
+    "sample": "Sample",
+    "illustrativeImage": "Illustrative image",
+    "placeholderTag": "Placeholder",
+    "draftTag": "Draft",
+    "configNotice": "Not configured yet. Add the real value in src/data/config.json."
+  },
+  "loading": { "title": "Loading…" },
+  "error": {
+    "title": "Something went wrong",
+    "description": "We could not load this page. Please try again, or return to the homepage.",
+    "retry": "Try again"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "This page could not be found",
+    "description": "The page you are looking for may have moved, or the vehicle may no longer be listed. Head back home or browse the inventory."
+  },
+  "imageFallback": "Photo not available"
+}

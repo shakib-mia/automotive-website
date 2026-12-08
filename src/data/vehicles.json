@@ -1,0 +1,1083 @@
+[
+  {
+    "id": "vehicle-001",
+    "slug": "toyota-corolla-axio-2021",
+    "brand": "Toyota",
+    "model": "Corolla Axio",
+    "title": {
+      "en": "Toyota Corolla Axio",
+      "bn": "টয়োটা করোলা অ্যাক্সিও"
+    },
+    "bodyType": "sedan",
+    "manufacturingYear": 2021,
+    "modelYear": 2021,
+    "price": 2750000,
+    "mileage": 38000,
+    "engineCapacity": 1500,
+    "fuelType": "petrol",
+    "transmission": "automatic",
+    "condition": "used",
+    "exteriorColor": "white",
+    "images": [
+      "https://images.pexels.com/photos/37620310/pexels-photo-37620310.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/11285174/pexels-photo-11285174.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/31095911/pexels-photo-31095911.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    ],
+    "description": {
+      "en": "A compact, economical family sedan. Sample listing with illustrative details for the inventory demo.",
+      "bn": "পরিবারের জন্য কমপ্যাক্ট ও সাশ্রয়ী একটি সেডান। ইনভেন্টরি ডেমোর জন্য নমুনা তালিকা ও কাল্পনিক তথ্য।"
+    },
+    "specifications": [
+      {
+        "key": "power",
+        "value": {
+          "en": "109 hp",
+          "bn": "১০৯ হর্সপাওয়ার"
+        }
+      },
+      {
+        "key": "drivetrain",
+        "value": {
+          "en": "Front-wheel drive",
+          "bn": "ফ্রন্ট-হুইল ড্রাইভ"
+        }
+      },
+      {
+        "key": "seats",
+        "value": {
+          "en": "5",
+          "bn": "৫"
+        }
+      },
+      {
+        "key": "fuelEconomy",
+        "value": {
+          "en": "Approx. 14 km/l (sample)",
+          "bn": "প্রায় ১৪ কি.মি./লিটার (নমুনা)"
+        }
+      }
+    ],
+    "features": [
+      "abs",
+      "airbags",
+      "reverse-camera",
+      "air-conditioning",
+      "power-windows",
+      "keyless-entry",
+      "touchscreen",
+      "cruise-control"
+    ],
+    "featured": true,
+    "sample": true,
+    "createdAt": "2026-01-18"
+  },
+  {
+    "id": "vehicle-002",
+    "slug": "honda-civic-2019",
+    "brand": "Honda",
+    "model": "Civic",
+    "title": {
+      "en": "Honda Civic",
+      "bn": "হোন্ডা সিভিক"
+    },
+    "bodyType": "sedan",
+    "manufacturingYear": 2019,
+    "modelYear": 2019,
+    "price": 3950000,
+    "mileage": 41000,
+    "engineCapacity": 1500,
+    "fuelType": "octane",
+    "transmission": "automatic",
+    "condition": "used",
+    "exteriorColor": "grey",
+    "images": [
+      "https://images.pexels.com/photos/38156302/pexels-photo-38156302.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/14120866/pexels-photo-14120866.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/16350068/pexels-photo-16350068.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    ],
+    "description": {
+      "en": "A sporty turbocharged sedan with a comfortable cabin. Sample listing for demonstration only.",
+      "bn": "আরামদায়ক কেবিনসহ স্পোর্টি টার্বোচার্জড সেডান। শুধুমাত্র ডেমোর জন্য নমুনা তালিকা।"
+    },
+    "specifications": [
+      {
+        "key": "power",
+        "value": {
+          "en": "173 hp",
+          "bn": "১৭৩ হর্সপাওয়ার"
+        }
+      },
+      {
+        "key": "drivetrain",
+        "value": {
+          "en": "Front-wheel drive",
+          "bn": "ফ্রন্ট-হুইল ড্রাইভ"
+        }
+      },
+      {
+        "key": "seats",
+        "value": {
+          "en": "5",
+          "bn": "৫"
+        }
+      },
+      {
+        "key": "fuelEconomy",
+        "value": {
+          "en": "Approx. 11 km/l (sample)",
+          "bn": "প্রায় ১১ কি.মি./লিটার (নমুনা)"
+        }
+      }
+    ],
+    "features": [
+      "abs",
+      "airbags",
+      "reverse-camera",
+      "air-conditioning",
+      "power-windows",
+      "keyless-entry",
+      "sunroof",
+      "touchscreen",
+      "cruise-control"
+    ],
+    "featured": false,
+    "sample": true,
+    "createdAt": "2025-12-02"
+  },
+  {
+    "id": "vehicle-003",
+    "slug": "honda-vezel-hybrid-2020",
+    "brand": "Honda",
+    "model": "Vezel Hybrid",
+    "title": {
+      "en": "Honda Vezel Hybrid",
+      "bn": "হোন্ডা ভেজেল হাইব্রিড"
+    },
+    "bodyType": "suv",
+    "manufacturingYear": 2020,
+    "modelYear": 2020,
+    "price": 4350000,
+    "mileage": 33000,
+    "engineCapacity": 1500,
+    "fuelType": "hybrid",
+    "transmission": "automatic",
+    "condition": "reconditioned",
+    "exteriorColor": "white",
+    "images": [
+      "https://images.pexels.com/photos/39211565/pexels-photo-39211565.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/12770250/pexels-photo-12770250.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/17612417/pexels-photo-17612417.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    ],
+    "description": {
+      "en": "A popular compact crossover with a hybrid drivetrain and flexible interior. Sample listing.",
+      "bn": "হাইব্রিড ড্রাইভট্রেন ও নমনীয় অভ্যন্তরসহ জনপ্রিয় কমপ্যাক্ট ক্রসওভার। নমুনা তালিকা।"
+    },
+    "specifications": [
+      {
+        "key": "power",
+        "value": {
+          "en": "132 hp",
+          "bn": "১৩২ হর্সপাওয়ার"
+        }
+      },
+      {
+        "key": "drivetrain",
+        "value": {
+          "en": "Front-wheel drive",
+          "bn": "ফ্রন্ট-হুইল ড্রাইভ"
+        }
+      },
+      {
+        "key": "seats",
+        "value": {
+          "en": "5",
+          "bn": "৫"
+        }
+      },
+      {
+        "key": "fuelEconomy",
+        "value": {
+          "en": "Approx. 18 km/l (sample)",
+          "bn": "প্রায় ১৮ কি.মি./লিটার (নমুনা)"
+        }
+      }
+    ],
+    "features": [
+      "abs",
+      "airbags",
+      "reverse-camera",
+      "air-conditioning",
+      "power-windows",
+      "keyless-entry",
+      "touchscreen",
+      "hybrid-system",
+      "led-headlights"
+    ],
+    "featured": true,
+    "sample": true,
+    "createdAt": "2026-02-10"
+  },
+  {
+    "id": "vehicle-004",
+    "slug": "toyota-land-cruiser-prado-2018",
+    "brand": "Toyota",
+    "model": "Land Cruiser Prado",
+    "title": {
+      "en": "Toyota Land Cruiser Prado",
+      "bn": "টয়োটা ল্যান্ড ক্রুজার প্রাডো"
+    },
+    "bodyType": "suv",
+    "manufacturingYear": 2018,
+    "modelYear": 2018,
+    "price": 12500000,
+    "mileage": 62000,
+    "engineCapacity": 2700,
+    "fuelType": "octane",
+    "transmission": "automatic",
+    "condition": "used",
+    "exteriorColor": "black",
+    "images": [
+      "https://images.pexels.com/photos/18029631/pexels-photo-18029631.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/18029606/pexels-photo-18029606.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/18029607/pexels-photo-18029607.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    ],
+    "description": {
+      "en": "A full-size, capable SUV built for long distances and rough roads. Sample listing.",
+      "bn": "দূরের পথ ও কঠিন সড়কের জন্য তৈরি পূর্ণ আকারের সক্ষম এসইউভি। নমুনা তালিকা।"
+    },
+    "specifications": [
+      {
+        "key": "power",
+        "value": {
+          "en": "161 hp",
+          "bn": "১৬১ হর্সপাওয়ার"
+        }
+      },
+      {
+        "key": "drivetrain",
+        "value": {
+          "en": "Four-wheel drive",
+          "bn": "ফোর-হুইল ড্রাইভ"
+        }
+      },
+      {
+        "key": "seats",
+        "value": {
+          "en": "7",
+          "bn": "৭"
+        }
+      },
+      {
+        "key": "fuelEconomy",
+        "value": {
+          "en": "Approx. 8 km/l (sample)",
+          "bn": "প্রায় ৮ কি.মি./লিটার (নমুনা)"
+        }
+      }
+    ],
+    "features": [
+      "abs",
+      "airbags",
+      "reverse-camera",
+      "air-conditioning",
+      "power-windows",
+      "keyless-entry",
+      "sunroof",
+      "leather-seats",
+      "four-wheel-drive",
+      "cruise-control"
+    ],
+    "featured": true,
+    "sample": true,
+    "createdAt": "2025-11-20"
+  },
+  {
+    "id": "vehicle-005",
+    "slug": "mitsubishi-outlander-2022",
+    "brand": "Mitsubishi",
+    "model": "Outlander",
+    "title": {
+      "en": "Mitsubishi Outlander",
+      "bn": "মিতসুবিশি আউটল্যান্ডার"
+    },
+    "bodyType": "suv",
+    "manufacturingYear": 2022,
+    "modelYear": 2022,
+    "price": 6900000,
+    "mileage": 18000,
+    "engineCapacity": 2000,
+    "fuelType": "petrol",
+    "transmission": "automatic",
+    "condition": "used",
+    "exteriorColor": "grey",
+    "images": [
+      "https://images.pexels.com/photos/17612417/pexels-photo-17612417.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/18207334/pexels-photo-18207334.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/12858932/pexels-photo-12858932.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    ],
+    "description": {
+      "en": "A spacious three-row crossover with a modern cabin. Sample listing.",
+      "bn": "আধুনিক কেবিনসহ প্রশস্ত তিন সারির ক্রসওভার। নমুনা তালিকা।"
+    },
+    "specifications": [
+      {
+        "key": "power",
+        "value": {
+          "en": "145 hp",
+          "bn": "১৪৫ হর্সপাওয়ার"
+        }
+      },
+      {
+        "key": "drivetrain",
+        "value": {
+          "en": "All-wheel drive",
+          "bn": "অল-হুইল ড্রাইভ"
+        }
+      },
+      {
+        "key": "seats",
+        "value": {
+          "en": "7",
+          "bn": "৭"
+        }
+      },
+      {
+        "key": "fuelEconomy",
+        "value": {
+          "en": "Approx. 11 km/l (sample)",
+          "bn": "প্রায় ১১ কি.মি./লিটার (নমুনা)"
+        }
+      }
+    ],
+    "features": [
+      "abs",
+      "airbags",
+      "reverse-camera",
+      "air-conditioning",
+      "power-windows",
+      "keyless-entry",
+      "touchscreen",
+      "led-headlights",
+      "cruise-control"
+    ],
+    "featured": false,
+    "sample": true,
+    "createdAt": "2026-01-05"
+  },
+  {
+    "id": "vehicle-006",
+    "slug": "nissan-x-trail-2019",
+    "brand": "Nissan",
+    "model": "X-Trail",
+    "title": {
+      "en": "Nissan X-Trail",
+      "bn": "নিসান এক্স-ট্রেইল"
+    },
+    "bodyType": "suv",
+    "manufacturingYear": 2019,
+    "modelYear": 2019,
+    "price": 4800000,
+    "mileage": 52000,
+    "engineCapacity": 2000,
+    "fuelType": "petrol",
+    "transmission": "automatic",
+    "condition": "used",
+    "exteriorColor": "green",
+    "images": [
+      "https://images.pexels.com/photos/33468137/pexels-photo-33468137.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/19896348/pexels-photo-19896348.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/12770250/pexels-photo-12770250.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    ],
+    "description": {
+      "en": "A practical family SUV with generous cargo space. Sample listing.",
+      "bn": "প্রচুর মালপত্রের জায়গাসহ ব্যবহারিক পারিবারিক এসইউভি। নমুনা তালিকা।"
+    },
+    "specifications": [
+      {
+        "key": "power",
+        "value": {
+          "en": "144 hp",
+          "bn": "১৪৪ হর্সপাওয়ার"
+        }
+      },
+      {
+        "key": "drivetrain",
+        "value": {
+          "en": "All-wheel drive",
+          "bn": "অল-হুইল ড্রাইভ"
+        }
+      },
+      {
+        "key": "seats",
+        "value": {
+          "en": "5",
+          "bn": "৫"
+        }
+      },
+      {
+        "key": "fuelEconomy",
+        "value": {
+          "en": "Approx. 10 km/l (sample)",
+          "bn": "প্রায় ১০ কি.মি./লিটার (নমুনা)"
+        }
+      }
+    ],
+    "features": [
+      "abs",
+      "airbags",
+      "reverse-camera",
+      "air-conditioning",
+      "power-windows",
+      "keyless-entry",
+      "sunroof",
+      "touchscreen"
+    ],
+    "featured": false,
+    "sample": true,
+    "createdAt": "2025-10-14"
+  },
+  {
+    "id": "vehicle-007",
+    "slug": "toyota-aqua-2019",
+    "brand": "Toyota",
+    "model": "Aqua",
+    "title": {
+      "en": "Toyota Aqua",
+      "bn": "টয়োটা অ্যাকোয়া"
+    },
+    "bodyType": "hatchback",
+    "manufacturingYear": 2019,
+    "modelYear": 2019,
+    "price": 1950000,
+    "mileage": 45000,
+    "engineCapacity": 1500,
+    "fuelType": "hybrid",
+    "transmission": "automatic",
+    "condition": "reconditioned",
+    "exteriorColor": "silver",
+    "images": [
+      "https://images.pexels.com/photos/35016609/pexels-photo-35016609.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/20303898/pexels-photo-20303898.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/14436192/pexels-photo-14436192.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    ],
+    "description": {
+      "en": "A fuel-efficient hybrid hatchback suited to city driving. Sample listing.",
+      "bn": "শহরে চালানোর উপযোগী জ্বালানি-সাশ্রয়ী হাইব্রিড হ্যাচব্যাক। নমুনা তালিকা।"
+    },
+    "specifications": [
+      {
+        "key": "power",
+        "value": {
+          "en": "74 hp",
+          "bn": "৭৪ হর্সপাওয়ার"
+        }
+      },
+      {
+        "key": "drivetrain",
+        "value": {
+          "en": "Front-wheel drive",
+          "bn": "ফ্রন্ট-হুইল ড্রাইভ"
+        }
+      },
+      {
+        "key": "seats",
+        "value": {
+          "en": "5",
+          "bn": "৫"
+        }
+      },
+      {
+        "key": "fuelEconomy",
+        "value": {
+          "en": "Approx. 22 km/l (sample)",
+          "bn": "প্রায় ২২ কি.মি./লিটার (নমুনা)"
+        }
+      }
+    ],
+    "features": [
+      "abs",
+      "airbags",
+      "air-conditioning",
+      "power-windows",
+      "hybrid-system",
+      "keyless-entry"
+    ],
+    "featured": false,
+    "sample": true,
+    "createdAt": "2025-12-22"
+  },
+  {
+    "id": "vehicle-008",
+    "slug": "suzuki-swift-2024",
+    "brand": "Suzuki",
+    "model": "Swift",
+    "title": {
+      "en": "Suzuki Swift",
+      "bn": "সুজুকি সুইফট"
+    },
+    "bodyType": "hatchback",
+    "manufacturingYear": 2024,
+    "modelYear": 2024,
+    "price": 2450000,
+    "mileage": 0,
+    "engineCapacity": 1200,
+    "fuelType": "petrol",
+    "transmission": "automatic",
+    "condition": "new",
+    "exteriorColor": "silver",
+    "images": [
+      "https://images.pexels.com/photos/10286399/pexels-photo-10286399.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/27138933/pexels-photo-27138933.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/20303898/pexels-photo-20303898.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    ],
+    "description": {
+      "en": "A lively, compact hatchback with easy handling. Sample listing for a brand-new condition filter demo.",
+      "bn": "সহজে চালানো যায় এমন প্রাণবন্ত কমপ্যাক্ট হ্যাচব্যাক। নতুন অবস্থার ফিল্টার ডেমোর জন্য নমুনা তালিকা।"
+    },
+    "specifications": [
+      {
+        "key": "power",
+        "value": {
+          "en": "82 hp",
+          "bn": "৮২ হর্সপাওয়ার"
+        }
+      },
+      {
+        "key": "drivetrain",
+        "value": {
+          "en": "Front-wheel drive",
+          "bn": "ফ্রন্ট-হুইল ড্রাইভ"
+        }
+      },
+      {
+        "key": "seats",
+        "value": {
+          "en": "5",
+          "bn": "৫"
+        }
+      },
+      {
+        "key": "fuelEconomy",
+        "value": {
+          "en": "Approx. 17 km/l (sample)",
+          "bn": "প্রায় ১৭ কি.মি./লিটার (নমুনা)"
+        }
+      }
+    ],
+    "features": [
+      "abs",
+      "airbags",
+      "reverse-camera",
+      "air-conditioning",
+      "power-windows",
+      "keyless-entry",
+      "touchscreen"
+    ],
+    "featured": true,
+    "sample": true,
+    "createdAt": "2026-03-01"
+  },
+  {
+    "id": "vehicle-009",
+    "slug": "kia-picanto-2022",
+    "brand": "Kia",
+    "model": "Picanto",
+    "title": {
+      "en": "Kia Picanto",
+      "bn": "কিয়া পিক্যান্টো"
+    },
+    "bodyType": "hatchback",
+    "manufacturingYear": 2022,
+    "modelYear": 2022,
+    "price": 1850000,
+    "mileage": 21000,
+    "engineCapacity": 1000,
+    "fuelType": "petrol",
+    "transmission": "manual",
+    "condition": "used",
+    "exteriorColor": "white",
+    "images": [
+      "https://images.pexels.com/photos/20475072/pexels-photo-20475072.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/20475010/pexels-photo-20475010.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    ],
+    "description": {
+      "en": "A small, easy-to-park city car with a manual gearbox. Sample listing.",
+      "bn": "সহজে পার্ক করা যায় এমন ছোট শহুরে গাড়ি, ম্যানুয়াল গিয়ারবক্সসহ। নমুনা তালিকা।"
+    },
+    "specifications": [
+      {
+        "key": "power",
+        "value": {
+          "en": "66 hp",
+          "bn": "৬৬ হর্সপাওয়ার"
+        }
+      },
+      {
+        "key": "drivetrain",
+        "value": {
+          "en": "Front-wheel drive",
+          "bn": "ফ্রন্ট-হুইল ড্রাইভ"
+        }
+      },
+      {
+        "key": "seats",
+        "value": {
+          "en": "5",
+          "bn": "৫"
+        }
+      },
+      {
+        "key": "fuelEconomy",
+        "value": {
+          "en": "Approx. 18 km/l (sample)",
+          "bn": "প্রায় ১৮ কি.মি./লিটার (নমুনা)"
+        }
+      }
+    ],
+    "features": [
+      "abs",
+      "airbags",
+      "air-conditioning",
+      "power-windows",
+      "touchscreen"
+    ],
+    "featured": false,
+    "sample": true,
+    "createdAt": "2026-02-18"
+  },
+  {
+    "id": "vehicle-010",
+    "slug": "hyundai-tucson-2021",
+    "brand": "Hyundai",
+    "model": "Tucson",
+    "title": {
+      "en": "Hyundai Tucson",
+      "bn": "হুন্ডাই টুসন"
+    },
+    "bodyType": "suv",
+    "manufacturingYear": 2021,
+    "modelYear": 2021,
+    "price": 5600000,
+    "mileage": 29000,
+    "engineCapacity": 2000,
+    "fuelType": "diesel",
+    "transmission": "automatic",
+    "condition": "used",
+    "exteriorColor": "black",
+    "images": [
+      "https://images.pexels.com/photos/19911371/pexels-photo-19911371.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/20082686/pexels-photo-20082686.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/19981247/pexels-photo-19981247.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    ],
+    "description": {
+      "en": "A stylish mid-size SUV with a refined diesel engine. Sample listing.",
+      "bn": "পরিশীলিত ডিজেল ইঞ্জিনসহ স্টাইলিশ মাঝারি আকারের এসইউভি। নমুনা তালিকা।"
+    },
+    "specifications": [
+      {
+        "key": "power",
+        "value": {
+          "en": "184 hp",
+          "bn": "১৮৪ হর্সপাওয়ার"
+        }
+      },
+      {
+        "key": "drivetrain",
+        "value": {
+          "en": "All-wheel drive",
+          "bn": "অল-হুইল ড্রাইভ"
+        }
+      },
+      {
+        "key": "seats",
+        "value": {
+          "en": "5",
+          "bn": "৫"
+        }
+      },
+      {
+        "key": "fuelEconomy",
+        "value": {
+          "en": "Approx. 13 km/l (sample)",
+          "bn": "প্রায় ১৩ কি.মি./লিটার (নমুনা)"
+        }
+      }
+    ],
+    "features": [
+      "abs",
+      "airbags",
+      "reverse-camera",
+      "air-conditioning",
+      "power-windows",
+      "keyless-entry",
+      "sunroof",
+      "leather-seats",
+      "led-headlights"
+    ],
+    "featured": false,
+    "sample": true,
+    "createdAt": "2026-01-27"
+  },
+  {
+    "id": "vehicle-011",
+    "slug": "toyota-hilux-2022",
+    "brand": "Toyota",
+    "model": "Hilux",
+    "title": {
+      "en": "Toyota Hilux",
+      "bn": "টয়োটা হাইলাক্স"
+    },
+    "bodyType": "pickup",
+    "manufacturingYear": 2022,
+    "modelYear": 2022,
+    "price": 7200000,
+    "mileage": 36000,
+    "engineCapacity": 2400,
+    "fuelType": "diesel",
+    "transmission": "manual",
+    "condition": "used",
+    "exteriorColor": "white",
+    "images": [
+      "https://images.pexels.com/photos/20137063/pexels-photo-20137063.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/32393940/pexels-photo-32393940.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/13080731/pexels-photo-13080731.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    ],
+    "description": {
+      "en": "A durable double-cab pickup for work and travel. Sample listing.",
+      "bn": "কাজ ও ভ্রমণের জন্য টেকসই ডাবল-ক্যাব পিকআপ। নমুনা তালিকা।"
+    },
+    "specifications": [
+      {
+        "key": "power",
+        "value": {
+          "en": "147 hp",
+          "bn": "১৪৭ হর্সপাওয়ার"
+        }
+      },
+      {
+        "key": "drivetrain",
+        "value": {
+          "en": "Four-wheel drive",
+          "bn": "ফোর-হুইল ড্রাইভ"
+        }
+      },
+      {
+        "key": "seats",
+        "value": {
+          "en": "5",
+          "bn": "৫"
+        }
+      },
+      {
+        "key": "fuelEconomy",
+        "value": {
+          "en": "Approx. 10 km/l (sample)",
+          "bn": "প্রায় ১০ কি.মি./লিটার (নমুনা)"
+        }
+      }
+    ],
+    "features": [
+      "abs",
+      "airbags",
+      "air-conditioning",
+      "power-windows",
+      "four-wheel-drive",
+      "reverse-camera"
+    ],
+    "featured": false,
+    "sample": true,
+    "createdAt": "2025-11-08"
+  },
+  {
+    "id": "vehicle-012",
+    "slug": "mercedes-benz-e-class-2017",
+    "brand": "Mercedes-Benz",
+    "model": "E-Class",
+    "title": {
+      "en": "Mercedes-Benz E-Class",
+      "bn": "মার্সিডিজ-বেনজ ই-ক্লাস"
+    },
+    "bodyType": "sedan",
+    "manufacturingYear": 2016,
+    "modelYear": 2017,
+    "price": 8900000,
+    "mileage": 58000,
+    "engineCapacity": 2000,
+    "fuelType": "petrol",
+    "transmission": "automatic",
+    "condition": "reconditioned",
+    "exteriorColor": "white",
+    "images": [
+      "https://images.pexels.com/photos/17233279/pexels-photo-17233279.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/17233277/pexels-photo-17233277.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/17241886/pexels-photo-17241886.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    ],
+    "description": {
+      "en": "An executive sedan with a refined interior and strong road presence. Sample listing.",
+      "bn": "পরিশীলিত অভ্যন্তর ও আভিজাত্যপূর্ণ উপস্থিতির এক্সিকিউটিভ সেডান। নমুনা তালিকা।"
+    },
+    "specifications": [
+      {
+        "key": "power",
+        "value": {
+          "en": "241 hp",
+          "bn": "২৪১ হর্সপাওয়ার"
+        }
+      },
+      {
+        "key": "drivetrain",
+        "value": {
+          "en": "Rear-wheel drive",
+          "bn": "রিয়ার-হুইল ড্রাইভ"
+        }
+      },
+      {
+        "key": "seats",
+        "value": {
+          "en": "5",
+          "bn": "৫"
+        }
+      },
+      {
+        "key": "fuelEconomy",
+        "value": {
+          "en": "Approx. 10 km/l (sample)",
+          "bn": "প্রায় ১০ কি.মি./লিটার (নমুনা)"
+        }
+      }
+    ],
+    "features": [
+      "abs",
+      "airbags",
+      "reverse-camera",
+      "air-conditioning",
+      "power-windows",
+      "keyless-entry",
+      "sunroof",
+      "leather-seats",
+      "touchscreen",
+      "led-headlights"
+    ],
+    "featured": true,
+    "sample": true,
+    "createdAt": "2025-12-15"
+  },
+  {
+    "id": "vehicle-013",
+    "slug": "honda-grace-hybrid-2019",
+    "brand": "Honda",
+    "model": "Grace Hybrid",
+    "title": {
+      "en": "Honda Grace Hybrid",
+      "bn": "হোন্ডা গ্রেস হাইব্রিড"
+    },
+    "bodyType": "sedan",
+    "manufacturingYear": 2019,
+    "modelYear": 2019,
+    "price": 2650000,
+    "mileage": 55000,
+    "engineCapacity": 1500,
+    "fuelType": "hybrid",
+    "transmission": "automatic",
+    "condition": "reconditioned",
+    "exteriorColor": "silver",
+    "images": [
+      "https://images.pexels.com/photos/14120866/pexels-photo-14120866.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/14033783/pexels-photo-14033783.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/20428028/pexels-photo-20428028.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    ],
+    "description": {
+      "en": "A comfortable hybrid sedan focused on efficiency. Sample listing.",
+      "bn": "দক্ষতার দিকে মনোযোগ দিয়ে তৈরি আরামদায়ক হাইব্রিড সেডান। নমুনা তালিকা।"
+    },
+    "specifications": [
+      {
+        "key": "power",
+        "value": {
+          "en": "110 hp",
+          "bn": "১১০ হর্সপাওয়ার"
+        }
+      },
+      {
+        "key": "drivetrain",
+        "value": {
+          "en": "Front-wheel drive",
+          "bn": "ফ্রন্ট-হুইল ড্রাইভ"
+        }
+      },
+      {
+        "key": "seats",
+        "value": {
+          "en": "5",
+          "bn": "৫"
+        }
+      },
+      {
+        "key": "fuelEconomy",
+        "value": {
+          "en": "Approx. 20 km/l (sample)",
+          "bn": "প্রায় ২০ কি.মি./লিটার (নমুনা)"
+        }
+      }
+    ],
+    "features": [
+      "abs",
+      "airbags",
+      "reverse-camera",
+      "air-conditioning",
+      "power-windows",
+      "keyless-entry",
+      "hybrid-system",
+      "touchscreen"
+    ],
+    "featured": false,
+    "sample": true,
+    "createdAt": "2025-10-30"
+  },
+  {
+    "id": "vehicle-014",
+    "slug": "mitsubishi-pajero-sport-2020",
+    "brand": "Mitsubishi",
+    "model": "Pajero Sport",
+    "title": {
+      "en": "Mitsubishi Pajero Sport",
+      "bn": "মিতসুবিশি পাজেরো স্পোর্ট"
+    },
+    "bodyType": "suv",
+    "manufacturingYear": 2020,
+    "modelYear": 2020,
+    "price": 8400000,
+    "mileage": 47000,
+    "engineCapacity": 2400,
+    "fuelType": "diesel",
+    "transmission": "automatic",
+    "condition": "used",
+    "exteriorColor": "black",
+    "images": [
+      "https://images.pexels.com/photos/10820126/pexels-photo-10820126.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/18207344/pexels-photo-18207344.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/18207328/pexels-photo-18207328.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    ],
+    "description": {
+      "en": "A rugged seven-seat SUV on a body-on-frame platform. Sample listing.",
+      "bn": "বডি-অন-ফ্রেম প্ল্যাটফর্মে তৈরি মজবুত সাত আসনের এসইউভি। নমুনা তালিকা।"
+    },
+    "specifications": [
+      {
+        "key": "power",
+        "value": {
+          "en": "181 hp",
+          "bn": "১৮১ হর্সপাওয়ার"
+        }
+      },
+      {
+        "key": "drivetrain",
+        "value": {
+          "en": "Four-wheel drive",
+          "bn": "ফোর-হুইল ড্রাইভ"
+        }
+      },
+      {
+        "key": "seats",
+        "value": {
+          "en": "7",
+          "bn": "৭"
+        }
+      },
+      {
+        "key": "fuelEconomy",
+        "value": {
+          "en": "Approx. 9 km/l (sample)",
+          "bn": "প্রায় ৯ কি.মি./লিটার (নমুনা)"
+        }
+      }
+    ],
+    "features": [
+      "abs",
+      "airbags",
+      "reverse-camera",
+      "air-conditioning",
+      "power-windows",
+      "keyless-entry",
+      "leather-seats",
+      "four-wheel-drive",
+      "cruise-control"
+    ],
+    "featured": false,
+    "sample": true,
+    "createdAt": "2025-11-28"
+  },
+  {
+    "id": "vehicle-015",
+    "slug": "toyota-corolla-cross-2023",
+    "brand": "Toyota",
+    "model": "Corolla Cross",
+    "title": {
+      "en": "Toyota Corolla Cross",
+      "bn": "টয়োটা করোলা ক্রস"
+    },
+    "bodyType": "suv",
+    "manufacturingYear": 2023,
+    "modelYear": 2023,
+    "price": 5950000,
+    "mileage": 12000,
+    "engineCapacity": 1800,
+    "fuelType": "hybrid",
+    "transmission": "automatic",
+    "condition": "used",
+    "exteriorColor": "white",
+    "images": [
+      "https://images.pexels.com/photos/14825003/pexels-photo-14825003.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/39211565/pexels-photo-39211565.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    ],
+    "description": {
+      "en": "A modern hybrid crossover with a bright, practical cabin. Sample listing.",
+      "bn": "উজ্জ্বল ও ব্যবহারিক কেবিনসহ আধুনিক হাইব্রিড ক্রসওভার। নমুনা তালিকা।"
+    },
+    "specifications": [
+      {
+        "key": "power",
+        "value": {
+          "en": "122 hp",
+          "bn": "১২২ হর্সপাওয়ার"
+        }
+      },
+      {
+        "key": "drivetrain",
+        "value": {
+          "en": "Front-wheel drive",
+          "bn": "ফ্রন্ট-হুইল ড্রাইভ"
+        }
+      },
+      {
+        "key": "seats",
+        "value": {
+          "en": "5",
+          "bn": "৫"
+        }
+      },
+      {
+        "key": "fuelEconomy",
+        "value": {
+          "en": "Approx. 19 km/l (sample)",
+          "bn": "প্রায় ১৯ কি.মি./লিটার (নমুনা)"
+        }
+      }
+    ],
+    "features": [
+      "abs",
+      "airbags",
+      "reverse-camera",
+      "air-conditioning",
+      "power-windows",
+      "keyless-entry",
+      "hybrid-system",
+      "touchscreen",
+      "led-headlights",
+      "cruise-control"
+    ],
+    "featured": true,
+    "sample": true,
+    "createdAt": "2026-02-25"
+  }
+]

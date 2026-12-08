@@ -1,0 +1,22 @@
+{
+  "main": [
+    { "label": "হোম", "href": "/" },
+    { "label": "গাড়ি", "href": "/vehicles" },
+    { "label": "সেবা", "href": "/services" },
+    { "label": "আমাদের সম্পর্কে", "href": "/about" },
+    { "label": "প্রশ্নোত্তর", "href": "/faq" },
+    { "label": "যোগাযোগ", "href": "/contact" }
+  ],
+  "footer": [
+    { "label": "গাড়ি", "href": "/vehicles" },
+    { "label": "সেবা", "href": "/services" },
+    { "label": "আমাদের সম্পর্কে", "href": "/about" },
+    { "label": "প্রশ্নোত্তর", "href": "/faq" },
+    { "label": "যোগাযোগ", "href": "/contact" }
+  ],
+  "legal": [
+    { "label": "গোপনীয়তা নীতি", "href": "/privacy-policy" },
+    { "label": "শর্তাবলী", "href": "/terms" }
+  ],
+  "cta": { "label": "অনুসন্ধান পাঠান", "href": "/contact" }
+}

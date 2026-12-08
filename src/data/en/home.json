@@ -1,0 +1,78 @@
+{
+  "hero": {
+    "eyebrow": "Showroom Editorial",
+    "title": "Find the car that fits the way you drive.",
+    "description": "Browse a curated inventory, compare vehicles side by side, and talk to us directly on WhatsApp. Clear information, no pressure.",
+    "primary": { "label": "Browse vehicles", "href": "/vehicles" },
+    "secondary": { "label": "Talk to us", "href": "/contact" },
+    "image": {
+      "src": "https://images.pexels.com/photos/14696345/pexels-photo-14696345.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "alt": "A sleek sedan lit by soft studio lighting against a dark backdrop"
+    },
+    "badges": ["Bilingual: English & বাংলা", "Search & filter inventory", "Direct WhatsApp inquiry"]
+  },
+  "featured": {
+    "eyebrow": "01 — Featured",
+    "title": "Featured vehicles",
+    "description": "A selection from our sample inventory. Listings are illustrative and not confirmed stock.",
+    "count": 4
+  },
+  "why": {
+    "eyebrow": "02 — Why choose us",
+    "title": "A calmer way to buy a car",
+    "description": "We built this showroom around clarity: honest information, easy comparison and a direct line to a real person.",
+    "items": [
+      { "icon": "eye", "title": "Clear information", "description": "Every listing presents year, mileage, engine, fuel and condition in a consistent layout." },
+      { "icon": "search", "title": "Easy comparison", "description": "Search, filter and sort the whole inventory by what matters to you." },
+      { "icon": "message-circle", "title": "Direct conversation", "description": "Ask a question on WhatsApp or send an inquiry — no forms to chase." },
+      { "icon": "file-text", "title": "Paperwork guidance", "description": "Sample service: guidance on the documents commonly needed when buying or selling." }
+    ]
+  },
+  "services": {
+    "eyebrow": "03 — Services",
+    "title": "How we can help",
+    "description": "Sample service offerings. Final services will be confirmed by the business.",
+    "count": 3
+  },
+  "brands": {
+    "eyebrow": "04 — Brands",
+    "title": "Brands in our sample inventory",
+    "description": "Pick a brand to see matching vehicles.",
+    "countLabel": "{count} in sample inventory"
+  },
+  "trust": {
+    "eyebrow": "05 — The experience",
+    "title": "What to expect when you reach out",
+    "description": "A simple, transparent process. This is how the experience is designed to work.",
+    "steps": [
+      { "title": "Explore", "description": "Browse the inventory at your own pace and shortlist vehicles." },
+      { "title": "Ask", "description": "Send an inquiry or message us on WhatsApp with your questions." },
+      { "title": "Confirm", "description": "Get confirmed details on availability, price and documents." },
+      { "title": "Decide", "description": "Take the time you need — there is no obligation to buy." }
+    ],
+    "disclaimer": "This describes the intended experience. Business processes will be confirmed before launch."
+  },
+  "promo": {
+    "eyebrow": "06 — Editorial",
+    "title": "Spend less time searching, more time driving.",
+    "description": "Use the inventory filters to narrow by budget, year, fuel type and transmission, and share a link to your exact search with family.",
+    "cta": { "label": "Start with filters", "href": "/vehicles" },
+    "image": {
+      "src": "https://images.pexels.com/photos/35113538/pexels-photo-35113538.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "alt": "A bright showroom with a white car on display"
+    },
+    "points": ["Price range filter", "Manufacturing year filter", "Fuel type and transmission", "New, used or reconditioned"]
+  },
+  "faq": {
+    "eyebrow": "07 — FAQ",
+    "title": "Common questions",
+    "description": "Quick answers to what buyers ask most.",
+    "count": 4
+  },
+  "contactCta": {
+    "title": "Have a vehicle in mind?",
+    "description": "Tell us what you are looking for and we will get back to you with confirmed details.",
+    "primary": { "label": "Contact us", "href": "/contact" },
+    "secondary": { "label": "Browse vehicles", "href": "/vehicles" }
+  }
+}

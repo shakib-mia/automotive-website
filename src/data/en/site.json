@@ -1,0 +1,29 @@
+{
+  "name": "Your Brand Motors",
+  "tagline": "Premium automotive showroom",
+  "description": "A bilingual automotive showroom website for Bangladesh. Business name, contact details and inventory shown here are editable placeholders.",
+  "address": ["[Showroom address — to be added]", "[City, Bangladesh]"],
+  "hours": [
+    { "days": "[Days — to be added]", "time": "[Opening hours — to be added]" }
+  ],
+  "placeholders": {
+    "phone": "[Phone number — to be added]",
+    "email": "[Email address — to be added]",
+    "address": "[Showroom address — to be added]",
+    "whatsapp": "[WhatsApp number — to be added]",
+    "hours": "[Business hours — to be added]"
+  },
+  "footer": {
+    "blurb": "A premium automotive showroom experience. All business details on this site are placeholders until confirmed.",
+    "sampleNotice": "Vehicles, prices and photos are sample content for demonstration and are not confirmed stock.",
+    "rights": "All rights reserved.",
+    "navigateTitle": "Explore",
+    "contactTitle": "Contact",
+    "followTitle": "Follow",
+    "legalTitle": "Legal"
+  },
+  "seo": {
+    "titleTemplate": "{title} | Your Brand Motors",
+    "ogImageAlt": "Showroom-quality car under studio lighting"
+  }
+}

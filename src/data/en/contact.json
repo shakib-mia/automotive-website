@@ -1,0 +1,74 @@
+{
+  "hero": {
+    "eyebrow": "Contact",
+    "title": "Let's talk about your next car.",
+    "description": "Send a message and we will prepare it for WhatsApp. Business contact details below are placeholders until confirmed."
+  },
+  "info": {
+    "title": "Contact details",
+    "phone": "Phone",
+    "email": "Email",
+    "address": "Address",
+    "hours": "Business hours",
+    "notice": "Contact details are placeholders and will appear here once configured in src/data/config.json and src/data/en/site.json."
+  },
+  "form": {
+    "title": "Send an inquiry",
+    "description": "Fill in the form and we will open WhatsApp with your message ready to send. Nothing is stored on this website.",
+    "labels": {
+      "name": "Full name",
+      "phone": "Phone number",
+      "email": "Email address",
+      "subject": "Subject",
+      "message": "Message"
+    },
+    "placeholders": {
+      "name": "Your name",
+      "phone": "e.g. 01XXXXXXXXX",
+      "email": "name@example.com",
+      "subject": "What is this about?",
+      "message": "Tell us what you are looking for…"
+    },
+    "optional": "optional",
+    "submit": "Continue on WhatsApp",
+    "submitting": "Opening WhatsApp…",
+    "errors": {
+      "required": "This field is required.",
+      "name": "Please enter your full name (at least 2 characters).",
+      "phone": "Enter a valid phone number, for example 01XXXXXXXXX or +8801XXXXXXXXX.",
+      "email": "Enter a valid email address, for example name@example.com.",
+      "message": "Please write a message of at least 10 characters."
+    },
+    "status": {
+      "successTitle": "WhatsApp opened",
+      "successBody": "Your message is ready in WhatsApp. Please press send there to deliver it — it has not been sent yet.",
+      "popupBlockedTitle": "WhatsApp was blocked by your browser",
+      "popupBlockedBody": "Your message is ready. Use the link below to open WhatsApp manually.",
+      "openManually": "Open WhatsApp",
+      "notConfiguredTitle": "WhatsApp number not configured",
+      "notConfiguredBody": "This website does not have a real WhatsApp number yet, so the message cannot be sent. Add it in src/data/config.json (contact.whatsappNumber).",
+      "invalid": "Please correct the highlighted fields and try again."
+    },
+    "whatsapp": {
+      "greeting": "Hello, I am contacting you through your website.",
+      "name": "Name",
+      "phone": "Phone",
+      "email": "Email",
+      "subject": "Subject",
+      "message": "Message",
+      "vehicle": "Vehicle"
+    },
+    "defaultSubject": "General inquiry",
+    "vehicleSubject": "Inquiry about {vehicle}"
+  },
+  "whatsapp": {
+    "title": "Prefer WhatsApp?",
+    "description": "Message us directly for a quick conversation.",
+    "button": "Chat on WhatsApp",
+    "message": "Hello, I would like to know more about your vehicles."
+  },
+  "map": {
+    "title": "Find us",
+    "unavailable": "A map will appear here once the showroom's real address is confirmed and configured."
+  }
+}

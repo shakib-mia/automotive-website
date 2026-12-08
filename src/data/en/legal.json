@@ -1,0 +1,74 @@
+{
+  "draftBadge": "Draft — pending business and legal review",
+  "privacy": {
+    "title": "Privacy Policy",
+    "description": "A draft outline of how this website handles information. It must be reviewed and completed by the business before publication.",
+    "draftNotice": "This is draft placeholder content. It does not describe confirmed business practices and must be reviewed by the business and a legal professional before use.",
+    "updatedNote": "Last updated: [date to be added on approval]",
+    "sections": [
+      {
+        "heading": "1. Overview",
+        "body": ["[Draft] Explain who operates this website and the purpose of this policy. Replace with the business's confirmed details."]
+      },
+      {
+        "heading": "2. Information you provide",
+        "body": [
+          "The contact form on this website prepares a message that opens in WhatsApp. This website does not have a database and does not store form entries.",
+          "[Draft] Describe how the business handles messages it receives through WhatsApp, phone or email once confirmed."
+        ]
+      },
+      {
+        "heading": "3. Language preference",
+        "body": ["This website saves your chosen language in a browser cookie so it can show the site in that language on your next visit."]
+      },
+      {
+        "heading": "4. Third-party services",
+        "body": ["[Draft] List any third-party services the business uses (for example, WhatsApp) and link to their policies once confirmed."]
+      },
+      {
+        "heading": "5. Your choices",
+        "body": ["[Draft] Explain how people can request information, corrections or deletion of data held by the business."]
+      },
+      {
+        "heading": "6. Contact",
+        "body": ["[Draft] Add the business's confirmed contact details for privacy questions."]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Terms & Conditions",
+    "description": "A draft outline of the terms for using this website. It must be reviewed and completed by the business before publication.",
+    "draftNotice": "This is draft placeholder content. It does not describe confirmed business terms and must be reviewed by the business and a legal professional before use.",
+    "updatedNote": "Last updated: [date to be added on approval]",
+    "sections": [
+      {
+        "heading": "1. Use of this website",
+        "body": ["[Draft] Describe acceptable use of the website and any conditions of access."]
+      },
+      {
+        "heading": "2. Sample content",
+        "body": ["Vehicles, prices, specifications, services and photos currently shown are illustrative samples. They are not offers, confirmed stock or guarantees of availability."]
+      },
+      {
+        "heading": "3. Pricing and availability",
+        "body": ["[Draft] Explain how final prices, availability and payment terms are confirmed once real inventory is published."]
+      },
+      {
+        "heading": "4. Inquiries",
+        "body": ["Sending an inquiry does not create a purchase agreement. [Draft] Add the business's confirmed process for responding to inquiries."]
+      },
+      {
+        "heading": "5. Intellectual property",
+        "body": ["[Draft] State ownership of site content and any image credits once confirmed."]
+      },
+      {
+        "heading": "6. Limitation of liability",
+        "body": ["[Draft] To be written by the business with legal guidance."]
+      },
+      {
+        "heading": "7. Changes to these terms",
+        "body": ["[Draft] Explain how updates to these terms will be communicated."]
+      }
+    ]
+  }
+}

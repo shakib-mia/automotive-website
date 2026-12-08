@@ -1,0 +1,22 @@
+{
+  "main": [
+    { "label": "Home", "href": "/" },
+    { "label": "Vehicles", "href": "/vehicles" },
+    { "label": "Services", "href": "/services" },
+    { "label": "About", "href": "/about" },
+    { "label": "FAQ", "href": "/faq" },
+    { "label": "Contact", "href": "/contact" }
+  ],
+  "footer": [
+    { "label": "Vehicles", "href": "/vehicles" },
+    { "label": "Services", "href": "/services" },
+    { "label": "About us", "href": "/about" },
+    { "label": "FAQ", "href": "/faq" },
+    { "label": "Contact", "href": "/contact" }
+  ],
+  "legal": [
+    { "label": "Privacy Policy", "href": "/privacy-policy" },
+    { "label": "Terms & Conditions", "href": "/terms" }
+  ],
+  "cta": { "label": "Send inquiry", "href": "/contact" }
+}

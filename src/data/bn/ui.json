@@ -1,0 +1,39 @@
+{
+  "skipToContent": "মূল কনটেন্টে যান",
+  "menu": { "open": "মেনু খুলুন", "close": "মেনু বন্ধ করুন", "label": "প্রধান নেভিগেশন" },
+  "language": { "label": "ভাষা", "en": "English", "bn": "বাংলা", "switchTo": "ভাষা পরিবর্তন করে {language} করুন" },
+  "breadcrumbs": { "label": "ব্রেডক্রাম্ব", "home": "হোম" },
+  "cta": {
+    "browseVehicles": "গাড়ি দেখুন",
+    "contactUs": "যোগাযোগ করুন",
+    "viewDetails": "বিস্তারিত দেখুন",
+    "viewAllVehicles": "সব গাড়ি দেখুন",
+    "viewAllFaq": "সব প্রশ্ন দেখুন",
+    "viewAllServices": "সব সেবা",
+    "sendInquiry": "অনুসন্ধান পাঠান",
+    "whatsapp": "হোয়াটসঅ্যাপ",
+    "callUs": "ফোন করুন",
+    "returnHome": "হোমে ফিরুন",
+    "backToVehicles": "গাড়ির তালিকায় ফিরুন"
+  },
+  "common": {
+    "featured": "বিশেষ",
+    "sample": "নমুনা",
+    "illustrativeImage": "উদাহরণস্বরূপ ছবি",
+    "placeholderTag": "প্লেসহোল্ডার",
+    "draftTag": "খসড়া",
+    "configNotice": "এখনো কনফিগার করা হয়নি। src/data/config.json ফাইলে প্রকৃত তথ্য যোগ করুন।"
+  },
+  "loading": { "title": "লোড হচ্ছে…" },
+  "error": {
+    "title": "কিছু একটা সমস্যা হয়েছে",
+    "description": "এই পৃষ্ঠাটি লোড করা যায়নি। আবার চেষ্টা করুন, অথবা হোমপেজে ফিরে যান।",
+    "retry": "আবার চেষ্টা করুন"
+  },
+  "notFound": {
+    "code": "৪০৪",
+    "title": "এই পৃষ্ঠাটি খুঁজে পাওয়া যায়নি",
+    "description": "আপনি যে পৃষ্ঠাটি খুঁজছেন তা সরানো হয়ে থাকতে পারে, অথবা গাড়িটি আর তালিকায় নেই। হোমে ফিরুন বা গাড়ির তালিকা দেখুন।"
+  },
+  "imageFallback": "ছবি পাওয়া যায়নি"
+}

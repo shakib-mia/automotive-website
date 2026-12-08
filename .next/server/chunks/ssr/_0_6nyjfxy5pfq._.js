@@ -1,0 +1,3 @@
+(()=>{"use strict";module.exports=[58983,a=>{var b=a.i(64831);let c={name:"loader-circle",size:24,node:[["path",{d:"M21 12a9 9 0 1 1-6.219-8.56",key:"13zald"}]],aliases:["loader-2"]};c.node;let d=(0,b.f)(c);a.s(["f",0,d],58983)},8876,a=>{var b=a.i(87924),c=a.i(58983),d=a.i(91042);a.s(["LoadingState",0,function(){let{ui:a}=(0,d.useLocaleContext)();return(0,b.jsxs)("div",{role:"status","aria-live":"polite",className:"flex min-h-[50vh] items-center justify-center gap-3 text-muted",children:[(0,b.jsx)(c.f,{"aria-hidden":"true",className:"size-5 animate-spin"}),(0,b.jsx)("span",{className:"text-sm font-medium",children:a.loading.title})]})}])}];})()
+
+//# sourceMappingURL=_0_6nyjfxy5pfq._.js.map

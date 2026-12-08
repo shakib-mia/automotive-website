@@ -1,0 +1,82 @@
+@import "tailwindcss";
+@import "@fontsource-variable/manrope/index.css";
+@import "@fontsource-variable/noto-sans-bengali/index.css";
+
+@theme {
+  --color-navy: #101820;
+  --color-steel: #293642;
+  --color-charcoal: #202a33;
+  --color-racing: #e63946;
+  --color-racing-dark: #c92f3c;
+  --color-paper: #f5f6f7;
+  --color-line: #dde1e5;
+  --color-muted: #5b6874;
+
+  --font-sans: "Manrope Variable", "Noto Sans Bengali Variable", ui-sans-serif, system-ui, sans-serif;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+
+  --shadow-soft: 0 1px 2px rgb(16 24 32 / 0.06), 0 8px 24px -12px rgb(16 24 32 / 0.18);
+
+  --animate-rise: rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html[lang="bn"] {
+  --font-sans: "Noto Sans Bengali Variable", "Manrope Variable", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background: #ffffff;
+  color: var(--color-navy);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+html[lang="bn"] body {
+  line-height: 1.7;
+}
+
+::selection {
+  background: var(--color-racing);
+  color: #fff;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-racing);
+  outline-offset: 3px;
+}
+
+.on-dark :focus-visible {
+  outline-color: #fff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

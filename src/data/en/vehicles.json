@@ -1,0 +1,129 @@
+{
+  "page": {
+    "eyebrow": "Inventory",
+    "title": "Browse our vehicle inventory",
+    "description": "Search by brand or model, then narrow the list by price, year, fuel type, transmission and condition.",
+    "sampleNotice": "All vehicles shown are sample listings with illustrative prices, specifications and photos. They are not confirmed stock."
+  },
+  "filters": {
+    "title": "Filters",
+    "open": "Filters",
+    "close": "Close filters",
+    "searchLabel": "Search vehicles",
+    "searchPlaceholder": "Search by brand or model",
+    "brand": "Brand",
+    "price": "Price range (৳)",
+    "priceMin": "Min price",
+    "priceMax": "Max price",
+    "year": "Manufacturing year",
+    "yearFrom": "From",
+    "yearTo": "To",
+    "fuelType": "Fuel type",
+    "transmission": "Transmission",
+    "condition": "Condition",
+    "any": "Any",
+    "clear": "Clear filters",
+    "showResults": "Show {count} results",
+    "sortLabel": "Sort by"
+  },
+  "sort": {
+    "newest": "Newest first",
+    "priceAsc": "Price: low to high",
+    "priceDesc": "Price: high to low"
+  },
+  "results": {
+    "one": "{count} vehicle found",
+    "other": "{count} vehicles found",
+    "activeFilters": "{count} active"
+  },
+  "empty": {
+    "title": "No vehicles match your search",
+    "description": "Try removing a filter, widening the price range, or searching a different brand or model.",
+    "action": "Clear all filters"
+  },
+  "enums": {
+    "fuelType": {
+      "petrol": "Petrol",
+      "octane": "Octane",
+      "diesel": "Diesel",
+      "hybrid": "Hybrid",
+      "cng": "CNG",
+      "electric": "Electric"
+    },
+    "transmission": { "automatic": "Automatic", "manual": "Manual" },
+    "condition": { "new": "New", "used": "Used", "reconditioned": "Reconditioned" },
+    "bodyType": {
+      "sedan": "Sedan",
+      "hatchback": "Hatchback",
+      "suv": "SUV",
+      "pickup": "Pickup",
+      "microbus": "Microbus"
+    },
+    "color": {
+      "white": "White",
+      "black": "Black",
+      "silver": "Silver",
+      "grey": "Grey",
+      "blue": "Blue",
+      "green": "Green",
+      "red": "Red"
+    }
+  },
+  "brands": {},
+  "specLabels": {
+    "power": "Power output",
+    "drivetrain": "Drivetrain",
+    "seats": "Seating capacity",
+    "fuelEconomy": "Fuel economy"
+  },
+  "featureLabels": {
+    "abs": "Anti-lock braking (ABS)",
+    "airbags": "Airbags",
+    "reverse-camera": "Reverse camera",
+    "air-conditioning": "Air conditioning",
+    "power-windows": "Power windows",
+    "keyless-entry": "Keyless entry",
+    "touchscreen": "Touchscreen infotainment",
+    "cruise-control": "Cruise control",
+    "sunroof": "Sunroof",
+    "hybrid-system": "Hybrid system",
+    "led-headlights": "LED headlights",
+    "leather-seats": "Leather seats",
+    "four-wheel-drive": "Four-wheel drive"
+  },
+  "card": { "featured": "Featured", "sample": "Sample", "km": "km", "cc": "cc" },
+  "detail": {
+    "labels": {
+      "price": "Price",
+      "manufacturingYear": "Manufacturing year",
+      "modelYear": "Model year",
+      "mileage": "Mileage",
+      "engineCapacity": "Engine capacity",
+      "fuelType": "Fuel type",
+      "transmission": "Transmission",
+      "condition": "Condition",
+      "exteriorColor": "Exterior color",
+      "bodyType": "Body type"
+    },
+    "overview": "Overview",
+    "specifications": "Technical specifications",
+    "features": "Features",
+    "gallery": "Vehicle gallery",
+    "galleryPrev": "Previous photo",
+    "galleryNext": "Next photo",
+    "galleryThumb": "Show photo {number}",
+    "related": "Related vehicles",
+    "relatedDescription": "Similar vehicles from the same sample inventory.",
+    "imageNotice": "Photos are illustrative stock images and may not show this exact vehicle.",
+    "sampleNotice": "Sample listing — price, specifications and availability are illustrative and not confirmed.",
+    "inquiry": {
+      "title": "Interested in this vehicle?",
+      "description": "Send us an inquiry and we will reply with confirmed details once real stock information is available.",
+      "button": "Send inquiry",
+      "whatsapp": "Inquire on WhatsApp",
+      "phone": "Phone"
+    },
+    "whatsappMessage": "Hello, I would like to ask about the {vehicle} ({year}), listed at {price}. Link: {url}",
+    "imageAlt": "{title} — photo {number} (illustrative)"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "hero": {
+    "eyebrow": "About us",
+    "title": "An automotive showroom built around clarity.",
+    "description": "Who we are, what we believe, and how we want every buyer to feel when they walk — or scroll — into our showroom.",
+    "image": {
+      "src": "https://images.pexels.com/photos/28380935/pexels-photo-28380935.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "alt": "A black luxury car displayed in a modern showroom with ambient lighting"
+    }
+  },
+  "intro": {
+    "title": "Introduction",
+    "paragraphs": [
+      "[Placeholder] Introduce the business here: who you are, the kinds of vehicles you work with and the customers you serve.",
+      "[Placeholder] Add the real story of the showroom when it is available. This text is editable in src/data/en/about.json."
+    ],
+    "placeholderNote": "Placeholder content — replace with confirmed business information. No company history, awards or achievements are claimed here."
+  },
+  "philosophy": {
+    "eyebrow": "Brand philosophy",
+    "title": "Cars deserve honest presentation.",
+    "text": "Good design makes good information easy to see. We aim for clean listings, plain language and photography that lets the vehicle speak for itself.",
+    "image": {
+      "src": "https://images.pexels.com/photos/10182840/pexels-photo-10182840.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "alt": "Sports cars lined up in a dimly lit garage"
+    }
+  },
+  "mission": {
+    "title": "Mission",
+    "text": "To make finding and enquiring about a vehicle simple, transparent and respectful of the buyer's time. [Editable placeholder]"
+  },
+  "vision": {
+    "title": "Vision",
+    "text": "To be a trusted automotive destination where information is clear and every conversation is direct. [Editable placeholder]"
+  },
+  "values": {
+    "title": "Core values",
+    "items": [
+      { "icon": "scale", "title": "Transparency", "description": "Clear details and plain language, with sample content always labeled." },
+      { "icon": "heart-handshake", "title": "Respect", "description": "No pressure — buyers decide at their own pace." },
+      { "icon": "badge-check", "title": "Accuracy", "description": "Information is confirmed before it is presented as fact." },
+      { "icon": "sparkles", "title": "Craft", "description": "Care in presentation, from photography to page detail." }
+    ]
+  },
+  "why": {
+    "title": "Why choose us",
+    "items": [
+      "A consistent, easy-to-compare vehicle layout",
+      "Search and filters that work on the whole inventory",
+      "Full support in English and বাংলা",
+      "A direct WhatsApp line for questions"
+    ]
+  },
+  "editorial": {
+    "image": {
+      "src": "https://images.pexels.com/photos/35113538/pexels-photo-35113538.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "alt": "A white car on display inside a bright showroom"
+    },
+    "caption": "Showroom imagery is illustrative stock photography."
+  },
+  "cta": {
+    "title": "Let us know what you are looking for",
+    "description": "Browse the inventory or send us a message — we are happy to help.",
+    "primary": { "label": "Browse vehicles", "href": "/vehicles" },
+    "secondary": { "label": "Contact us", "href": "/contact" }
+  }
+}
