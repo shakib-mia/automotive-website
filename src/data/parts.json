@@ -1,0 +1,686 @@
+[
+  {
+    "id": "part-001",
+    "slug": "toyota-corolla-brake-pads-front",
+    "title": {
+      "en": "Front Brake Pads - Toyota Corolla",
+      "bn": "ফ্রন্ট ব্রেক প্যাড - টয়োটা করোলা"
+    },
+    "category": "brakes",
+    "brand": "Toyota Genuine",
+    "model": "04465-02340",
+    "compatibleVehicles": [
+      "Toyota Corolla 2014-2019",
+      "Toyota Corolla Axio 2014-2019",
+      "Toyota Corolla Fielder 2014-2019"
+    ],
+    "price": 4500,
+    "condition": "new",
+    "warrantyMonths": 12,
+    "stockQuantity": 25,
+    "images": [
+      "https://images.pexels.com/photos/11285174/pexels-photo-11285174.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/31095911/pexels-photo-31095911.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    ],
+    "description": {
+      "en": "Genuine Toyota front brake pads for Corolla models. Provides excellent stopping power with low dust and noise. Direct OEM replacement.",
+      "bn": "টয়োটা করোলা মডেলের জন্য আসল টয়োটা ফ্রন্ট ব্রেক প্যাড। কম ধুলো ও শব্দের সাথে দমदार ব্রেকিং প্রদান করে। সরাসরি OEM রিপ্লেসমেন্ট।"
+    },
+    "specifications": [
+      {
+        "key": "position",
+        "value": {
+          "en": "Front",
+          "bn": "সামনে"
+        }
+      },
+      {
+        "key": "material",
+        "value": {
+          "en": "Ceramic",
+          "bn": "সিরামিক"
+        }
+      },
+      {
+        "key": "quantity",
+        "value": {
+          "en": "Set of 4 pads",
+          "bn": "৪টি প্যাডের সেট"
+        }
+      },
+      {
+        "key": "partNumber",
+        "value": {
+          "en": "04465-02340",
+          "bn": "০৪৪৬৫-০২৩৪০"
+        }
+      }
+    ],
+    "shop": {
+      "name": "Auto Parts Bangladesh",
+      "location": "Dhaka, Bangladesh",
+      "address": "123 Mirpur Road, Dhanmondi, Dhaka-1205",
+      "phone": "+880-2-8123456",
+      "email": "info@autopartsbd.com",
+      "whatsappNumber": "8801712345678",
+      "hours": "Sat-Thu: 9:00 AM - 8:00 PM, Fri: 2:00 PM - 8:00 PM",
+      "rating": 4.8,
+      "verified": true
+    },
+    "featured": true,
+    "sample": true,
+    "createdAt": "2026-01-15"
+  },
+  {
+    "id": "part-002",
+    "slug": "honda-civic-air-filter",
+    "title": {
+      "en": "Engine Air Filter - Honda Civic",
+      "bn": "ইঞ্জিন এয়ার ফিল্টার - হোন্ডা সিভিক"
+    },
+    "category": "engine",
+    "brand": "Honda Genuine",
+    "model": "17220-5AA-A00",
+    "compatibleVehicles": [
+      "Honda Civic 2016-2021",
+      "Honda CR-V 2017-2022",
+      "Honda Accord 2018-2022"
+    ],
+    "price": 1200,
+    "condition": "new",
+    "warrantyMonths": 6,
+    "stockQuantity": 40,
+    "images": [
+      "https://images.pexels.com/photos/38156302/pexels-photo-38156302.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/14120866/pexels-photo-14120866.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    ],
+    "description": {
+      "en": "Genuine Honda engine air filter. Ensures optimal airflow for better fuel efficiency and engine performance. Easy to install.",
+      "bn": "আসল হোন্ডা ইঞ্জিন এয়ার ফিল্টার। বাতাস প্রবাহ দক্ষতার সাথে নিশ্চিত করে আরও ভালো জ্বালানি সাশ্রয় এবং ইঞ্জিন পারফরম্যান্স দেয়। সহজে ইনস্টল করা যায়।"
+    },
+    "specifications": [
+      {
+        "key": "type",
+        "value": {
+          "en": "Panel filter",
+          "bn": "প্যানেল ফিল্টার"
+        }
+      },
+      {
+        "key": "material",
+        "value": {
+          "en": "High-flow media",
+          "bn": "উচ্চ-প্রবাহ মিডিয়া"
+        }
+      },
+      {
+        "key": "partNumber",
+        "value": {
+          "en": "17220-5AA-A00",
+          "bn": "১৭২২০-৫এএ-এ০০"
+        }
+      }
+    ],
+    "shop": {
+      "name": "Honda Parts Center",
+      "location": "Chittagong, Bangladesh",
+      "address": "456 CDA Avenue, Nasirabad, Chittagong-4210",
+      "phone": "+880-31-2567890",
+      "email": "sales@hondapartsctg.com",
+      "whatsappNumber": "8801812345678",
+      "hours": "Sat-Thu: 8:30 AM - 7:30 PM, Fri: Closed",
+      "rating": 4.7,
+      "verified": true
+    },
+    "featured": true,
+    "sample": true,
+    "createdAt": "2026-01-20"
+  },
+  {
+    "id": "part-003",
+    "slug": "toyota-hilux-suspension-kit",
+    "title": {
+      "en": "Suspension Kit - Toyota Hilux",
+      "bn": "সাসপেনশন কিট - টয়োটা হাইলাক্স"
+    },
+    "category": "suspension",
+    "brand": "KYB",
+    "model": "KYB-334000",
+    "compatibleVehicles": [
+      "Toyota Hilux 2015-2023",
+      "Toyota Fortuner 2015-2023"
+    ],
+    "price": 18500,
+    "condition": "new",
+    "warrantyMonths": 24,
+    "stockQuantity": 12,
+    "images": [
+      "https://images.pexels.com/photos/20137063/pexels-photo-20137063.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/32393940/pexels-photo-32393940.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    ],
+    "description": {
+      "en": "Complete KYB suspension kit for Toyota Hilux. Includes front struts, rear shocks, and mounting hardware. Restores ride quality and handling.",
+      "bn": "টয়োটা হাইলাক্সের জন্য সম্পূর্ণ KYB সাসপেনশন কিট। ফ্রন্ট স্ট্রাটস, রিয়ার শক্স এবং মাউন্টিং হার্ডওয়্যার অন্তর্ভুক্ত। রাইড মানের এবং হ্যান্ডলিং পুনরুদ্ধার করে।"
+    },
+    "specifications": [
+      {
+        "key": "position",
+        "value": {
+          "en": "Front & Rear",
+          "bn": "সামনে ও পেছনে"
+        }
+      },
+      {
+        "key": "type",
+        "value": {
+          "en": "Gas-charged",
+          "bn": "গ্যাস-চার্জড"
+        }
+      },
+      {
+        "key": "includes",
+        "value": {
+          "en": "2 front struts, 2 rear shocks, mounts",
+          "bn": "২টি ফ্রন্ট স্ট্রাট, ২টি রিয়ার শক, মাউন্টস"
+        }
+      },
+      {
+        "key": "partNumber",
+        "value": {
+          "en": "KYB-334000",
+          "bn": "KYB-৩৩৪০০০"
+        }
+      }
+    ],
+    "shop": {
+      "name": "Suspension Specialists Ltd",
+      "location": "Gazipur, Bangladesh",
+      "address": "789 Tongi Industrial Area, Gazipur-1710",
+      "phone": "+880-2-9876543",
+      "email": "orders@suspensionspecialists.com",
+      "whatsappNumber": "8801912345678",
+      "hours": "Sat-Thu: 9:00 AM - 6:00 PM, Fri: Closed",
+      "rating": 4.9,
+      "verified": true
+    },
+    "featured": false,
+    "sample": true,
+    "createdAt": "2026-02-01"
+  },
+  {
+    "id": "part-004",
+    "slug": "mitsubishi-pajero-clutch-kit",
+    "title": {
+      "en": "Clutch Kit - Mitsubishi Pajero Sport",
+      "bn": "ক্লাচ কিট - মিতসুবিশি পাজেরো স্পোর্ট"
+    },
+    "category": "transmission",
+    "brand": "Exedy",
+    "model": "EXD-07089",
+    "compatibleVehicles": [
+      "Mitsubishi Pajero Sport 2015-2023",
+      "Mitsubishi Triton 2015-2023"
+    ],
+    "price": 12800,
+    "condition": "new",
+    "warrantyMonths": 18,
+    "stockQuantity": 8,
+    "images": [
+      "https://images.pexels.com/photos/10820126/pexels-photo-10820126.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/18207344/pexels-photo-18207344.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    ],
+    "description": {
+      "en": "Exedy clutch kit for Mitsubishi Pajero Sport. Includes clutch disc, pressure plate, and release bearing. Smooth engagement and durability.",
+      "bn": "মিতসুবিশি পাজেরো স্পোর্টের জন্য Exedy ক্লাচ কিট। ক্লাচ ডিস্ক, প্রেশার প্লেট এবং রিলিজ 베어িং অন্তর্ভুক্ত। মসৃণ এনগেজমেন্ট এবং টেকসই।"
+    },
+    "specifications": [
+      {
+        "key": "type",
+        "value": {
+          "en": "Heavy duty",
+          "bn": "ভারি ডিউটি"
+        }
+      },
+      {
+        "key": "includes",
+        "value": {
+          "en": "Clutch disc, pressure plate, release bearing, alignment tool",
+          "bn": "ক্লাচ ডিস্ক, প্রেশার প্লেট, রিলিজ 베어িং, অ্যালাইনমেন্ট টুল"
+        }
+      },
+      {
+        "key": "partNumber",
+        "value": {
+          "en": "EXD-07089",
+          "bn": "EXD-০৭০৮৯"
+        }
+      }
+    ],
+    "shop": {
+      "name": "Transmission World",
+      "location": "Dhaka, Bangladesh",
+      "address": "321 Tejgaon Industrial Area, Dhaka-1208",
+      "phone": "+880-2-5555444",
+      "email": "info@transmissionworld.com",
+      "whatsappNumber": "8801612345678",
+      "hours": "Sat-Thu: 9:00 AM - 7:00 PM, Fri: 3:00 PM - 7:00 PM",
+      "rating": 4.6,
+      "verified": true
+    },
+    "featured": true,
+    "sample": true,
+    "createdAt": "2026-02-10"
+  },
+  {
+    "id": "part-005",
+    "slug": "nissan-x-trail-radiator",
+    "title": {
+      "en": "Radiator - Nissan X-Trail",
+      "bn": "রেডিয়েটর - নিসান এক্স-ট্রেইল"
+    },
+    "category": "cooling",
+    "brand": "Denso",
+    "model": "DEN-214600",
+    "compatibleVehicles": [
+      "Nissan X-Trail 2014-2020",
+      "Nissan Qashqai 2014-2021"
+    ],
+    "price": 8900,
+    "condition": "new",
+    "warrantyMonths": 12,
+    "stockQuantity": 15,
+    "images": [
+      "https://images.pexels.com/photos/33468137/pexels-photo-33468137.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/19896348/pexels-photo-19896348.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    ],
+    "description": {
+      "en": "Denso radiator for Nissan X-Trail. High-efficiency cooling with corrosion-resistant construction. Direct fit OEM replacement.",
+      "bn": "নিসান এক্স-ট্রেইলের জন্য Denso রেডিয়েটর। করোশন-প্রতিরোধী কাঠামো দিয়ে উচ্চ দক্ষতার শীতলন। সরাসরি ফিট OEM রিপ্লেসমেন্ট।"
+    },
+    "specifications": [
+      {
+        "key": "coreSize",
+        "value": {
+          "en": "650mm x 450mm x 26mm",
+          "bn": "৬৫০মিমি x ৪৫০মিমি x ২৬মিমি"
+        }
+      },
+      {
+        "key": "material",
+        "value": {
+          "en": "Aluminum core, plastic tanks",
+          "bn": "অ্যালুমিনিয়াম কোর, প্লাস্টিক ট্যাঙ্ক"
+        }
+      },
+      {
+        "key": "partNumber",
+        "value": {
+          "en": "DEN-214600",
+          "bn": "DEN-২১৪৬০০"
+        }
+      }
+    ],
+    "shop": {
+      "name": "Coolant & Radiator Hub",
+      "location": "Narayanganj, Bangladesh",
+      "address": "101 BSCIC Industrial Estate, Narayanganj-1400",
+      "phone": "+880-2-7777888",
+      "email": "sales@coolantradiator.com",
+      "whatsappNumber": "8801512345678",
+      "hours": "Sat-Thu: 8:00 AM - 6:00 PM, Fri: Closed",
+      "rating": 4.5,
+      "verified": true
+    },
+    "featured": false,
+    "sample": true,
+    "createdAt": "2026-02-15"
+  },
+  {
+    "id": "part-006",
+    "slug": "hyundai-tucson-headlight-assembly",
+    "title": {
+      "en": "Headlight Assembly - Hyundai Tucson",
+      "bn": "হেডলাইট অ্যাসেম্বলি - হুন্ডাই টুসন"
+    },
+    "category": "electrical",
+    "brand": "Hyundai Mobis",
+    "model": "92102-D4100",
+    "compatibleVehicles": [
+      "Hyundai Tucson 2016-2021",
+      "Hyundai Santa Fe 2019-2023"
+    ],
+    "price": 15600,
+    "condition": "new",
+    "warrantyMonths": 12,
+    "stockQuantity": 10,
+    "images": [
+      "https://images.pexels.com/photos/19911371/pexels-photo-19911371.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/20082686/pexels-photo-20082686.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    ],
+    "description": {
+      "en": "Genuine Hyundai Mobis headlight assembly for Tucson. LED projector with DRL. Plug-and-play installation.",
+      "bn": "হুন্ডাই টুসনের জন্য আসল Hyundai Mobis হেডলাইট অ্যাসেম্বলি। DRL সহ LED প্রোজেক্টর। প্লাগ-এন্ড-প্লে ইনস্টলেশন।"
+    },
+    "specifications": [
+      {
+        "key": "position",
+        "value": {
+          "en": "Left (Driver side)",
+          "bn": "বাম (ড্রাইভার সাইড)"
+        }
+      },
+      {
+        "key": "bulbType",
+        "value": {
+          "en": "LED projector",
+          "bn": "LED প্রোজেক্টর"
+        }
+      },
+      {
+        "key": "features",
+        "value": {
+          "en": "DRL, auto-leveling",
+          "bn": "DRL, অটো-লেভেলিং"
+        }
+      },
+      {
+        "key": "partNumber",
+        "value": {
+          "en": "92102-D4100",
+          "bn": "৯২১০২-ডি৪১০০"
+        }
+      }
+    ],
+    "shop": {
+      "name": "Hyundai Electrical Parts",
+      "location": "Dhaka, Bangladesh",
+      "address": "555 Banani Commercial Area, Dhaka-1213",
+      "phone": "+880-2-3333444",
+      "email": "parts@hyundaielectrical.com",
+      "whatsappNumber": "8801412345678",
+      "hours": "Sat-Thu: 9:30 AM - 8:00 PM, Fri: 2:00 PM - 8:00 PM",
+      "rating": 4.8,
+      "verified": true
+    },
+    "featured": true,
+    "sample": true,
+    "createdAt": "2026-03-01"
+  },
+  {
+    "id": "part-007",
+    "slug": "toyota-corolla-shock-absorber-rear",
+    "title": {
+      "en": "Rear Shock Absorber - Toyota Corolla",
+      "bn": "রিয়ার শক অ্যাবসরবার - টয়োটা করোলা"
+    },
+    "category": "suspension",
+    "brand": "KYB",
+    "model": "KYB-344000",
+    "compatibleVehicles": [
+      "Toyota Corolla 2014-2019",
+      "Toyota Corolla Axio 2014-2019"
+    ],
+    "price": 3200,
+    "condition": "new",
+    "warrantyMonths": 12,
+    "stockQuantity": 30,
+    "images": [
+      "https://images.pexels.com/photos/14696345/pexels-photo-14696345.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    ],
+    "description": {
+      "en": "KYB rear shock absorber for Toyota Corolla. Gas-charged for consistent damping. Restores comfort and stability.",
+      "bn": "টয়োটা করোলার জন্য KYB রিয়ার শক অ্যাবসরবার। অনুovalent ড্যাম্পিংয়ের জন্য গ্যাস-চার্জড। কমফর্ট এবং স্থিতিশীলতা পুনরুদ্ধার করে।"
+    },
+    "specifications": [
+      {
+        "key": "position",
+        "value": {
+          "en": "Rear",
+          "bn": "পেছনে"
+        }
+      },
+      {
+        "key": "type",
+        "value": {
+          "en": "Twin-tube gas-charged",
+          "bn": "টվিন-টিউব গ্যাস-চার্জড"
+        }
+      },
+      {
+        "key": "partNumber",
+        "value": {
+          "en": "KYB-344000",
+          "bn": "KYB-৩৪৪০০০"
+        }
+      }
+    ],
+    "shop": {
+      "name": "Auto Parts Bangladesh",
+      "location": "Dhaka, Bangladesh",
+      "address": "123 Mirpur Road, Dhanmondi, Dhaka-1205",
+      "phone": "+880-2-8123456",
+      "email": "info@autopartsbd.com",
+      "whatsappNumber": "8801712345678",
+      "hours": "Sat-Thu: 9:00 AM - 8:00 PM, Fri: 2:00 PM - 8:00 PM",
+      "rating": 4.8,
+      "verified": true
+    },
+    "featured": false,
+    "sample": true,
+    "createdAt": "2026-03-10"
+  },
+  {
+    "id": "part-008",
+    "slug": "suzuki-swift-battery",
+    "title": {
+      "en": "Car Battery - Suzuki Swift",
+      "bn": "কার ব্যাটারি - সুজুকি সুইফট"
+    },
+    "category": "electrical",
+    "brand": "Amaron",
+    "model": "AMR-42B20L",
+    "compatibleVehicles": [
+      "Suzuki Swift 2017-2024",
+      "Suzuki Baleno 2016-2022",
+      "Suzuki Dzire 2017-2023"
+    ],
+    "price": 5500,
+    "condition": "new",
+    "warrantyMonths": 36,
+    "stockQuantity": 20,
+    "images": [
+      "https://images.pexels.com/photos/10286399/pexels-photo-10286399.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/27138933/pexels-photo-27138933.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    ],
+    "description": {
+      "en": "Amaron car battery for Suzuki Swift. Maintenance-free with high cranking power. 36-month warranty.",
+      "bn": "সুজুকি সুইফটের জন্য Amaron কার ব্যাটারি। রক্ষণাবেক্ষণ-মুক্ত এবং উচ্চ ক্র্যাঙ্কিং পাওয়ার। ৩৬ মাসের ওয়ারেন্টি।"
+    },
+    "specifications": [
+      {
+        "key": "type",
+        "value": {
+          "en": "Maintenance-free",
+          "bn": "রক্ষণাবেক্ষণ-মুক্ত"
+        }
+      },
+      {
+        "key": "capacity",
+        "value": {
+          "en": "42Ah",
+          "bn": "৪২এএচ"
+        }
+      },
+      {
+        "key": "cca",
+        "value": {
+          "en": "380 CCA",
+          "bn": "৩৮০ CCA"
+        }
+      },
+      {
+        "key": "partNumber",
+        "value": {
+          "en": "AMR-42B20L",
+          "bn": "AMR-৪২B২০L"
+        }
+      }
+    ],
+    "shop": {
+      "name": "Battery Point",
+      "location": "Khulna, Bangladesh",
+      "address": "222 Khan Jahan Ali Road, Khulna-9100",
+      "phone": "+880-41-723456",
+      "email": "info@batterypoint.com",
+      "whatsappNumber": "8801312345678",
+      "hours": "Sat-Thu: 9:00 AM - 7:00 PM, Fri: 2:00 PM - 7:00 PM",
+      "rating": 4.7,
+      "verified": true
+    },
+    "featured": false,
+    "sample": true,
+    "createdAt": "2026-03-15"
+  },
+  {
+    "id": "part-009",
+    "slug": "mercedes-benz-brake-disc-front",
+    "title": {
+      "en": "Front Brake Disc - Mercedes-Benz E-Class",
+      "bn": "ফ্রন্ট ব্রেক ডিস্ক - মার্সিডিজ-বেনজ ই-ক্লাস"
+    },
+    "category": "brakes",
+    "brand": "Brembo",
+    "model": "BRM-098765",
+    "compatibleVehicles": [
+      "Mercedes-Benz E-Class 2016-2023",
+      "Mercedes-Benz C-Class 2018-2023"
+    ],
+    "price": 8500,
+    "condition": "new",
+    "warrantyMonths": 24,
+    "stockQuantity": 6,
+    "images": [
+      "https://images.pexels.com/photos/17233279/pexels-photo-17233279.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/17233277/pexels-photo-17233277.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    ],
+    "description": {
+      "en": "Brembo front brake disc for Mercedes-Benz E-Class. High-carbon cast iron for superior heat dissipation. UV coated for corrosion resistance.",
+      "bn": "মার্সিডিজ-বেনজ ই-ক্লাসের জন্য Brembo ফ্রন্ট ব্রেক ডিস্ক।_UV কোটেড করোশন প্রতিরোধের জন্য। উন্নত তাপ বিতরণের জন্য হাই-কার্বন কাস্ট আইরন।"
+    },
+    "specifications": [
+      {
+        "key": "position",
+        "value": {
+          "en": "Front",
+          "bn": "সামনে"
+        }
+      },
+      {
+        "key": "diameter",
+        "value": {
+          "en": "330mm",
+          "bn": "৩৩০মিমি"
+        }
+      },
+      {
+        "key": "thickness",
+        "value": {
+          "en": "32mm",
+          "bn": "৩২মিমি"
+        }
+      },
+      {
+        "key": "material",
+        "value": {
+          "en": "High-carbon cast iron",
+          "bn": "হাই-কার্বন কাস্ট আইরন"
+        }
+      },
+      {
+        "key": "partNumber",
+        "value": {
+          "en": "BRM-098765",
+          "bn": "BRM-০৯৮৭৬৫"
+        }
+      }
+    ],
+    "shop": {
+      "name": "Premium Auto Parts",
+      "location": "Dhaka, Bangladesh",
+      "address": "777 Gulshan Avenue, Gulshan-1, Dhaka-1212",
+      "phone": "+880-2-8888999",
+      "email": "sales@premiumautoparts.com",
+      "whatsappNumber": "8801212345678",
+      "hours": "Sat-Thu: 10:00 AM - 9:00 PM, Fri: 3:00 PM - 9:00 PM",
+      "rating": 4.9,
+      "verified": true
+    },
+    "featured": true,
+    "sample": true,
+    "createdAt": "2026-03-20"
+  },
+  {
+    "id": "part-010",
+    "slug": "kia-picanto-cabin-filter",
+    "title": {
+      "en": "Cabin Air Filter - Kia Picanto",
+      "bn": "কেবিন এয়ার ফিল্টার - কিয়া পিক্যান্টো"
+    },
+    "category": "engine",
+    "brand": "Mann-Filter",
+    "model": "CUK-2539",
+    "compatibleVehicles": [
+      "Kia Picanto 2017-2023",
+      "Kia Morning 2017-2023",
+      "Hyundai i10 2017-2023"
+    ],
+    "price": 850,
+    "condition": "new",
+    "warrantyMonths": 6,
+    "stockQuantity": 50,
+    "images": [
+      "https://images.pexels.com/photos/20475072/pexels-photo-20475072.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    ],
+    "description": {
+      "en": "Mann-Filter cabin air filter for Kia Picanto. Activated carbon layer removes odors and pollutants. Easy replacement.",
+      "bn": "কিয়া পিক্যান্টোর জন্য Mann-Filter কেবিন এয়ার ফিল্টার। সক্রিয় কার্বন লেয়ার গন্ধ ও দুষ্প্রভাব দূর করে। সহজ রিপ্লেসমেন্ট।"
+    },
+    "specifications": [
+      {
+        "key": "type",
+        "value": {
+          "en": "Activated carbon",
+          "bn": "সক্রিয় কার্বন"
+        }
+      },
+      {
+        "key": "dimensions",
+        "value": {
+          "en": "205 x 195 x 30 mm",
+          "bn": "২০৫ x ১৯৫ x ৩০ মিমি"
+        }
+      },
+      {
+        "key": "partNumber",
+        "value": {
+          "en": "CUK-2539",
+          "bn": "CUK-২৫৩৯"
+        }
+      }
+    ],
+    "shop": {
+      "name": "Filter House",
+      "location": "Rajshahi, Bangladesh",
+      "address": "888 Shaheb Bazar, Rajshahi-6100",
+      "phone": "+880-721-777888",
+      "email": "orders@filterhouse.com",
+      "whatsappNumber": "8801112345678",
+      "hours": "Sat-Thu: 9:00 AM - 6:00 PM, Fri: Closed",
+      "rating": 4.6,
+      "verified": true
+    },
+    "featured": false,
+    "sample": true,
+    "createdAt": "2026-03-25"
+  }
+]

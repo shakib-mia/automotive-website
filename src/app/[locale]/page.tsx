@@ -4,13 +4,14 @@ import {
   FaqPreviewSection,
   FeaturedSection,
   HeroSection,
+  PartsSection,
   PromoSection,
   ServicesSection,
   TrustSection,
   WhySection,
 } from "@/components/home/HomeSections";
 import { CtaBand } from "@/components/shared/CtaBand";
-import { getBrandStats, getDictionary, getFeaturedVehicles } from "@/lib/data";
+import { getBrandStats, getDictionary, getFeaturedParts, getFeaturedVehicles } from "@/lib/data";
 import { resolveLocale } from "@/lib/params";
 import { buildMetadata } from "@/lib/seo";
 
@@ -52,6 +53,12 @@ export default async function HomePage({ params }: Props) {
       />
       <BrandsSection locale={locale} data={home.brands} brands={getBrandStats(locale)} />
       <TrustSection locale={locale} data={home.trust} />
+      <PartsSection
+        locale={locale}
+        ui={ui}
+        data={home.parts}
+        parts={getFeaturedParts(locale, home.parts.count)}
+      />
       <PromoSection locale={locale} data={home.promo} />
       <FaqPreviewSection
         locale={locale}

@@ -1,3 +1,9 @@
 {
-  "/[locale]/contact/page": "app/[locale]/contact/page.js"
+  "/[locale]/about/page": "app/[locale]/about/page.js",
+  "/[locale]/contact/page": "app/[locale]/contact/page.js",
+  "/[locale]/page": "app/[locale]/page.js",
+  "/[locale]/parts/[slug]/page": "app/[locale]/parts/[slug]/page.js",
+  "/[locale]/parts/page": "app/[locale]/parts/page.js",
+  "/[locale]/vehicles/[slug]/page": "app/[locale]/vehicles/[slug]/page.js",
+  "/[locale]/vehicles/page": "app/[locale]/vehicles/page.js"
 }

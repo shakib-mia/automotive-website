@@ -1,0 +1,130 @@
+{
+  "page": {
+    "eyebrow": "Parts Catalog",
+    "title": "Browse genuine auto parts",
+    "description": "Search by category, brand, or compatible vehicle. Every part includes shop details with location and address for easy purchase.",
+    "sampleNotice": "All parts shown are sample listings with illustrative prices and availability. They are not confirmed stock."
+  },
+  "filters": {
+    "title": "Filters",
+    "open": "Filters",
+    "close": "Close filters",
+    "searchLabel": "Search parts",
+    "searchPlaceholder": "Search by part name, brand or vehicle",
+    "category": "Category",
+    "brand": "Brand",
+    "price": "Price range (৳)",
+    "priceMin": "Min price",
+    "priceMax": "Max price",
+    "condition": "Condition",
+    "any": "Any",
+    "clear": "Clear filters",
+    "showResults": "Show {count} results",
+    "sortLabel": "Sort by"
+  },
+  "sort": {
+    "newest": "Newest first",
+    "priceAsc": "Price: low to high",
+    "priceDesc": "Price: high to low"
+  },
+  "results": {
+    "one": "{count} part found",
+    "other": "{count} parts found",
+    "activeFilters": "{count} active"
+  },
+  "empty": {
+    "title": "No parts match your search",
+    "description": "Try removing a filter, widening the price range, or searching a different category or brand.",
+    "action": "Clear all filters"
+  },
+  "enums": {
+    "category": {
+      "engine": "Engine",
+      "transmission": "Transmission",
+      "suspension": "Suspension",
+      "brakes": "Brakes",
+      "electrical": "Electrical",
+      "body": "Body",
+      "interior": "Interior",
+      "cooling": "Cooling",
+      "exhaust": "Exhaust",
+      "steering": "Steering"
+    },
+    "condition": {
+      "new": "New",
+      "used": "Used",
+      "reconditioned": "Reconditioned"
+    }
+  },
+  "brands": {
+    "Toyota Genuine": "Toyota Genuine",
+    "Honda Genuine": "Honda Genuine",
+    "KYB": "KYB",
+    "Exedy": "Exedy",
+    "Denso": "Denso",
+    "Hyundai Mobis": "Hyundai Mobis",
+    "Amaron": "Amaron",
+    "Brembo": "Brembo",
+    "Mann-Filter": "Mann-Filter"
+  },
+  "specLabels": {
+    "position": "Position",
+    "material": "Material",
+    "quantity": "Quantity",
+    "partNumber": "Part number",
+    "type": "Type",
+    "coreSize": "Core size",
+    "includes": "Includes",
+    "bulbType": "Bulb type",
+    "features": "Features",
+    "diameter": "Diameter",
+    "thickness": "Thickness",
+    "capacity": "Capacity",
+    "cca": "Cold cranking amps",
+    "dimensions": "Dimensions"
+  },
+  "card": {
+    "featured": "Featured",
+    "sample": "Sample",
+    "stock": "In stock",
+    "warranty": "Warranty"
+  },
+  "detail": {
+    "labels": {
+      "price": "Price",
+      "category": "Category",
+      "brand": "Brand",
+      "model": "Model",
+      "compatibleVehicles": "Compatible vehicles",
+      "condition": "Condition",
+      "warranty": "Warranty",
+      "stock": "Stock",
+      "shopName": "Shop name",
+      "shopLocation": "Location",
+      "shopAddress": "Address",
+      "shopPhone": "Phone",
+      "shopEmail": "Email",
+      "shopHours": "Hours",
+      "shopRating": "Rating"
+    },
+    "overview": "Overview",
+    "specifications": "Specifications",
+    "gallery": "Part gallery",
+    "galleryPrev": "Previous photo",
+    "galleryNext": "Next photo",
+    "galleryThumb": "Show photo {number}",
+    "related": "Related parts",
+    "relatedDescription": "Similar parts from the same category.",
+    "imageNotice": "Photos are illustrative stock images and may not show this exact part.",
+    "sampleNotice": "Sample listing — price, specifications and availability are illustrative and not confirmed.",
+    "inquiry": {
+      "title": "Interested in this part?",
+      "description": "Contact the shop directly for confirmed pricing, availability, and fitment verification.",
+      "button": "Send inquiry",
+      "whatsapp": "Inquire on WhatsApp",
+      "phone": "Call shop"
+    },
+    "whatsappMessage": "Hello, I would like to ask about the {part} (Part #: {partNumber}), listed at {price}. Link: {url}",
+    "imageAlt": "{title} — photo {number} (illustrative)"
+  }
+}

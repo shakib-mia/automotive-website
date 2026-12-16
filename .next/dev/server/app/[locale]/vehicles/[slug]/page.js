@@ -12,7 +12,7 @@ R.c("server/chunks/ssr/node_modules_next_dist_client_components_0gwchfmfj4u8k._.
 R.c("server/chunks/ssr/node_modules_next_dist_client_components_builtin_forbidden_0symwr9mbf-fh.js")
 R.c("server/chunks/ssr/node_modules_next_dist_client_components_builtin_unauthorized_0l_sp0xky89qu.js")
 R.c("server/chunks/ssr/node_modules_next_dist_client_components_builtin_global-error_0q-w892nagajq.js")
-R.c("server/chunks/ssr/src_13opj0q30wng4._.js")
+R.c("server/chunks/ssr/src_179y6r0t2aqrw._.js")
 R.c("server/chunks/ssr/node_modules_0ro7931f0bga9._.js")
 R.c("server/chunks/ssr/src_app_[locale]_error_tsx_1b85wnm509ii3._.js")
 R.c("server/chunks/ssr/src_1sv9y8nxw036u._.js")

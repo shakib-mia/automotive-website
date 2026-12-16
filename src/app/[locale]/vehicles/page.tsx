@@ -44,6 +44,7 @@ export default async function VehiclesPage({ params, searchParams }: Props) {
         title={copy.page.title}
         description={copy.page.description}
         crumbs={[{ label: copy.page.eyebrow }]}
+        aos="fade-up"
       />
       <Container className="py-10 sm:py-14">
         <Notice className="mb-10">{copy.page.sampleNotice}</Notice>

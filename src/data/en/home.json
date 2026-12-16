@@ -69,6 +69,12 @@
     "description": "Quick answers to what buyers ask most.",
     "count": 4
   },
+  "parts": {
+    "eyebrow": "08 — Parts Catalog",
+    "title": "Genuine auto parts",
+    "description": "Browse a curated selection of genuine parts with verified shop locations. Every part includes shop name, address, and contact details.",
+    "count": 4
+  },
   "contactCta": {
     "title": "Have a vehicle in mind?",
     "description": "Tell us what you are looking for and we will get back to you with confirmed details.",

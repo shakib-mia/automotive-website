@@ -119,6 +119,7 @@ export interface UiData {
     viewAllVehicles: string;
     viewAllFaq: string;
     viewAllServices: string;
+    viewAllParts: string;
     sendInquiry: string;
     whatsapp: string;
     callUs: string;
@@ -163,6 +164,7 @@ export interface HomeData {
     points: string[];
   };
   faq: PageIntro & { count: number };
+  parts: PageIntro & { count: number };
   contactCta: CtaBlock;
 }
 
@@ -470,4 +472,196 @@ export interface FilterOptions {
   fuels: FilterOption[];
   transmissions: FilterOption[];
   conditions: FilterOption[];
+}
+
+/* ------------------------------------------------------------------ */
+/* Parts                                                               */
+/* ------------------------------------------------------------------ */
+
+export type PartCategory =
+  | "engine"
+  | "transmission"
+  | "suspension"
+  | "brakes"
+  | "electrical"
+  | "body"
+  | "interior"
+  | "cooling"
+  | "exhaust"
+  | "steering";
+
+export type PartCondition = "new" | "used" | "reconditioned";
+
+/** Raw, language-neutral part record from src/data/parts.json. */
+export interface PartRecord {
+  id: string;
+  slug: string;
+  title: LocalizedText;
+  category: PartCategory;
+  brand: string;
+  model: string;
+  compatibleVehicles: string[];
+  price: number;
+  condition: PartCondition;
+  warrantyMonths: number;
+  stockQuantity: number;
+  images: string[];
+  description: LocalizedText;
+  specifications: { key: string; value: LocalizedText }[];
+  shop: {
+    name: string;
+    location: string;
+    address: string;
+    phone: string;
+    email: string;
+    whatsappNumber: string;
+    hours: string;
+    rating: number;
+    verified: boolean;
+  };
+  featured: boolean;
+  sample: boolean;
+  createdAt: string;
+}
+
+export interface PartsData {
+  page: PageIntro & { sampleNotice: string };
+  filters: {
+    title: string;
+    open: string;
+    close: string;
+    searchLabel: string;
+    searchPlaceholder: string;
+    category: string;
+    brand: string;
+    price: string;
+    priceMin: string;
+    priceMax: string;
+    condition: string;
+    any: string;
+    clear: string;
+    showResults: string;
+    sortLabel: string;
+  };
+  sort: { newest: string; priceAsc: string; priceDesc: string };
+  results: { one: string; other: string; activeFilters: string };
+  empty: { title: string; description: string; action: string };
+  enums: {
+    category: Record<PartCategory, string>;
+    condition: Record<PartCondition, string>;
+  };
+  brands: Record<string, string>;
+  specLabels: Record<string, string>;
+  card: { featured: string; sample: string; stock: string; warranty: string };
+  detail: {
+    labels: {
+      price: string;
+      category: string;
+      brand: string;
+      model: string;
+      compatibleVehicles: string;
+      condition: string;
+      warranty: string;
+      stock: string;
+      shopName: string;
+      shopLocation: string;
+      shopAddress: string;
+      shopPhone: string;
+      shopEmail: string;
+      shopHours: string;
+      shopRating: string;
+    };
+    overview: string;
+    specifications: string;
+    gallery: string;
+    galleryPrev: string;
+    galleryNext: string;
+    galleryThumb: string;
+    related: string;
+    relatedDescription: string;
+    imageNotice: string;
+    sampleNotice: string;
+    inquiry: { title: string; description: string; button: string; whatsapp: string; phone: string };
+    whatsappMessage: string;
+    imageAlt: string;
+  };
+}
+
+/** Localized, display-ready part used by cards and the client-side explorer. */
+export interface PartSummary {
+  id: string;
+  slug: string;
+  title: string;
+  category: PartCategory;
+  categoryLabel: string;
+  brand: string;
+  model: string;
+  compatibleVehicles: string[];
+  price: number;
+  condition: PartCondition;
+  conditionLabel: string;
+  warrantyMonths: number;
+  stockQuantity: number;
+  image: string;
+  imageAlt: string;
+  featured: boolean;
+  sample: boolean;
+  shopName: string;
+  shopLocation: string;
+  shopAddress: string;
+  createdAt: string;
+  searchText: string;
+  priceLabel: string;
+  warrantyLabel: string;
+  stockLabel: string;
+}
+
+export type PartSortKey = "newest" | "price-asc" | "price-desc";
+
+export interface PartFilters {
+  q: string;
+  category: string;
+  brand: string;
+  priceMin: string;
+  priceMax: string;
+  condition: string;
+  sort: PartSortKey;
+}
+
+export interface PartDetail {
+  summary: PartSummary;
+  description: string;
+  facts: { key: string; label: string; value: string }[];
+  specs: { label: string; value: string }[];
+  images: ImageAsset[];
+  priceLabel: string;
+  shop: {
+    name: string;
+    location: string;
+    address: string;
+    phone: string;
+    email: string;
+    whatsappNumber: string;
+    hours: string;
+    rating: number;
+    verified: boolean;
+  };
+}
+
+export interface PartCategoryStat {
+  category: PartCategory;
+  label: string;
+  count: number;
+}
+
+export interface ShopInfo {
+  name: string;
+  location: string;
+  address: string;
+  phone: string;
+  email: string;
+  whatsappNumber: string;
+  hours: string;
+  rating: number;
+  verified: boolean;
 }

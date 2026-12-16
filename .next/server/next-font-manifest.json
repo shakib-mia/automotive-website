@@ -5,6 +5,8 @@
     "[project]/src/app/[locale]/contact/page": [],
     "[project]/src/app/[locale]/faq/page": [],
     "[project]/src/app/[locale]/page": [],
+    "[project]/src/app/[locale]/parts/[slug]/page": [],
+    "[project]/src/app/[locale]/parts/page": [],
     "[project]/src/app/[locale]/privacy-policy/page": [],
     "[project]/src/app/[locale]/services/page": [],
     "[project]/src/app/[locale]/terms/page": [],

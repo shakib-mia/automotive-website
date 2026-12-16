@@ -115,7 +115,7 @@ self.__SERVER_FILES_MANIFEST={
         "transform": "lodash/{{member}}"
       }
     },
-    "outputFileTracingRoot": "/home/shakib/Downloads/bilingual-automotive-website-implementation",
+    "outputFileTracingRoot": "/home/shakib/projects/automotive-website",
     "enablePrerenderSourceMaps": true,
     "cacheComponents": false,
     "cacheLife": {
@@ -351,13 +351,13 @@ self.__SERVER_FILES_MANIFEST={
     "htmlLimitedBots": "[\\w-]-Google|Google-[\\w-]|Chrome-Lighthouse|Slurp|DuckDuckBot|baiduspider|yandex|sogou|bitlybot|tumblr|vkShare|quora link preview|redditbot|ia_archiver|Bingbot|BingPreview|applebot|facebookexternalhit|facebookcatalog|Twitterbot|LinkedInBot|Slackbot|Discordbot|WhatsApp|SkypeUriPreview|Yeti|googleweblight",
     "bundlePagesRouterDependencies": false,
     "configFileName": "next.config.ts",
-    "repoRoot": "/home/shakib/Downloads/bilingual-automotive-website-implementation",
+    "repoRoot": "/home/shakib/projects/automotive-website",
     "turbopack": {
-      "root": "/home/shakib/Downloads/bilingual-automotive-website-implementation"
+      "root": "/home/shakib/projects/automotive-website"
     },
     "distDirRoot": ".next"
   },
-  "appDir": "/home/shakib/Downloads/bilingual-automotive-website-implementation",
+  "appDir": "/home/shakib/projects/automotive-website",
   "relativeAppDir": "",
   "files": [
     ".next/package.json",

@@ -2,6 +2,7 @@
   "main": [
     { "label": "Home", "href": "/" },
     { "label": "Vehicles", "href": "/vehicles" },
+    { "label": "Parts", "href": "/parts" },
     { "label": "Services", "href": "/services" },
     { "label": "About", "href": "/about" },
     { "label": "FAQ", "href": "/faq" },
@@ -9,6 +10,7 @@
   ],
   "footer": [
     { "label": "Vehicles", "href": "/vehicles" },
+    { "label": "Parts", "href": "/parts" },
     { "label": "Services", "href": "/services" },
     { "label": "About us", "href": "/about" },
     { "label": "FAQ", "href": "/faq" },

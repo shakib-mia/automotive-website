@@ -1,0 +1,130 @@
+{
+  "page": {
+    "eyebrow": "পার্টস ক্যাটালগ",
+    "title": "আসল অটো পার্টস খুঁজুন",
+    "description": "বিভাগ, ব্র্যান্ড বা উপযোগী গাড়ি দিয়ে খুঁজুন। প্রতিটি পার্টের সাথে দোকানের বিবরণ, অবস্থান ও ঠিকানা থাকে সহজ কেনার জন্য।",
+    "sampleNotice": "এখানে দেখানো সব পার্টস নমুনা তালিকা; দাম ও প্রাপ্যতা কাল্পনিক। এগুলো নিশ্চিত স্টক নয়।"
+  },
+  "filters": {
+    "title": "ফিল্টার",
+    "open": "ফিল্টার",
+    "close": "ফিল্টার বন্ধ করুন",
+    "searchLabel": "পার্টস খুঁজুন",
+    "searchPlaceholder": "পার্টের নাম, ব্র্যান্ড বা গাড়ি দিয়ে খুঁজুন",
+    "category": "বিভাগ",
+    "brand": "ব্র্যান্ড",
+    "price": "দামের সীমা (৳)",
+    "priceMin": "সর্বনিম্ন দাম",
+    "priceMax": "সর্বোচ্চ দাম",
+    "condition": "অবস্থা",
+    "any": "যেকোনো",
+    "clear": "ফিল্টার মুছুন",
+    "showResults": "{count}টি ফলাফল দেখুন",
+    "sortLabel": "সাজান"
+  },
+  "sort": {
+    "newest": "সর্বশেষ আগে",
+    "priceAsc": "দাম: কম থেকে বেশি",
+    "priceDesc": "দাম: বেশি থেকে কম"
+  },
+  "results": {
+    "one": "{count}টি পার্ট পাওয়া গেছে",
+    "other": "{count}টি পার্ট পাওয়া গেছে",
+    "activeFilters": "{count}টি সক্রিয়"
+  },
+  "empty": {
+    "title": "আপনার অনুসন্ধানের সাথে কোনো পার্ট মেলেনি",
+    "description": "একটি ফিল্টার সরিয়ে দেখুন, দামের সীমা বাড়ান, অথবা অন্য বিভাগ বা ব্র্যান্ড খুঁজুন।",
+    "action": "সব ফিল্টার মুছুন"
+  },
+  "enums": {
+    "category": {
+      "engine": "ইঞ্জিন",
+      "transmission": "ট্রান্সমিশন",
+      "suspension": "সাসপেনশন",
+      "brakes": "ব্রেক",
+      "electrical": "ইলেকট্রিক্যাল",
+      "body": "বডি",
+      "interior": "অভ্যন্তর",
+      "cooling": "শীতলন",
+      "exhaust": "একজস্ট",
+      "steering": "স্টিয়ারিং"
+    },
+    "condition": {
+      "new": "নতুন",
+      "used": "ব্যবহৃত",
+      "reconditioned": "রিকন্ডিশন্ড"
+    }
+  },
+  "brands": {
+    "Toyota Genuine": "টয়োজা আসল",
+    "Honda Genuine": "হোন্ডা আসল",
+    "KYB": "KYB",
+    "Exedy": "Exedy",
+    "Denso": "Denso",
+    "Hyundai Mobis": "Hyundai Mobis",
+    "Amaron": "Amaron",
+    "Brembo": "Brembo",
+    "Mann-Filter": "Mann-Filter"
+  },
+  "specLabels": {
+    "position": "অবস্থান",
+    "material": "উপাদান",
+    "quantity": "পরিমাণ",
+    "partNumber": "পার্ট নম্বর",
+    "type": "ধরণ",
+    "coreSize": "কোরের আকার",
+    "includes": "অন্তর্ভুক্ত",
+    "bulbType": "বাল্বের ধরণ",
+    "features": "ফিচার",
+    "diameter": "ব্যাসার্ধ",
+    "thickness": "প্রস্থ",
+    "capacity": "ক্ষমতা",
+    "cca": "শীতল ক্র্যাঙ্কিং অ্যাম্পার",
+    "dimensions": "পরিমাপ"
+  },
+  "card": {
+    "featured": "বিশেষ",
+    "sample": "নমুনা",
+    "stock": "স্টকে আছে",
+    "warranty": "ওয়ারেন্টি"
+  },
+  "detail": {
+    "labels": {
+      "price": "দাম",
+      "category": "বিভাগ",
+      "brand": "ব্র্যান্ড",
+      "model": "মডেল",
+      "compatibleVehicles": "উপযোগী গাড়ি",
+      "condition": "অবস্থা",
+      "warranty": "ওয়ারেন্টি",
+      "stock": "স্টক",
+      "shopName": "দোকানের নাম",
+      "shopLocation": "অবস্থান",
+      "shopAddress": "ঠিকানা",
+      "shopPhone": "ফোন",
+      "shopEmail": "ইমেইল",
+      "shopHours": "সময়সূচি",
+      "shopRating": "রেটিং"
+    },
+    "overview": "সংক্ষিপ্ত বিবরণ",
+    "specifications": "স্পেসিফিকেশন",
+    "gallery": "পার্টের ছবি",
+    "galleryPrev": "আগের ছবি",
+    "galleryNext": "পরের ছবি",
+    "galleryThumb": "{number} নম্বর ছবি দেখুন",
+    "related": "সম্পর্কিত পার্টস",
+    "relatedDescription": "একই বিভাগের অনুরূপ পার্টস।",
+    "imageNotice": "ছবিগুলো উদাহরণস্বরূপ স্টক ছবি; এই নির্দিষ্ট পার্টের ছবি নাও হতে পারে।",
+    "sampleNotice": "নমুনা তালিকা — দাম, স্পেসিফিকেশন ও প্রাপ্যতা কাল্পনিক এবং নিশ্চিত নয়।",
+    "inquiry": {
+      "title": "এই পার্টটি নিয়ে আগ্রহী?",
+      "description": "নিশ্চিত দাম, প্রাপ্যতা ও ফিটমেন্ট যাচাইয়ের জন্য সরাসরি দোকানের সাথে যোগাযোগ করুন।",
+      "button": "অনুসন্ধান পাঠান",
+      "whatsapp": "হোয়াটসঅ্যাপে জানুন",
+      "phone": "দোকানে ফোন করুন"
+    },
+    "whatsappMessage": "আসসালামু আলাইকুম, আমি {part} (পার্ট নম্বর: {partNumber}) সম্পর্কে জানতে চাই, যার তালিকাভুক্ত দাম {price}। লিংক: {url}",
+    "imageAlt": "{title} — ছবি {number} (উদাহরণস্বরূপ)"
+  }
+}

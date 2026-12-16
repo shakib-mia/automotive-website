@@ -55,6 +55,23 @@
       "namedRegex": "^/(?<nxtPlocale>[^/]+?)/faq(?:/)?$"
     },
     {
+      "page": "/[locale]/parts",
+      "regex": "^/([^/]+?)/parts(?:/)?$",
+      "routeKeys": {
+        "nxtPlocale": "nxtPlocale"
+      },
+      "namedRegex": "^/(?<nxtPlocale>[^/]+?)/parts(?:/)?$"
+    },
+    {
+      "page": "/[locale]/parts/[slug]",
+      "regex": "^/([^/]+?)/parts/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPlocale": "nxtPlocale",
+        "nxtPslug": "nxtPslug"
+      },
+      "namedRegex": "^/(?<nxtPlocale>[^/]+?)/parts/(?<nxtPslug>[^/]+?)(?:/)?$"
+    },
+    {
       "page": "/[locale]/privacy-policy",
       "regex": "^/([^/]+?)/privacy\\-policy(?:/)?$",
       "routeKeys": {
@@ -123,6 +140,12 @@
       "regex": "^/api/health(?:/)?$",
       "routeKeys": {},
       "namedRegex": "^/api/health(?:/)?$"
+    },
+    {
+      "page": "/api/parts/inquiry",
+      "regex": "^/api/parts/inquiry(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/parts/inquiry(?:/)?$"
     }
   ],
   "dataRoutes": [],

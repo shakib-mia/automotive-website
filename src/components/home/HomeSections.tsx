@@ -8,9 +8,10 @@ import { SafeImage } from "@/components/shared/SafeImage";
 import { SectionHeading } from "@/components/shared/SectionHeading";
 import { ServiceCard } from "@/components/services/ServiceCard";
 import { VehicleGrid } from "@/components/vehicles/VehicleGrid";
+import { PartCard } from "@/components/parts/PartCard";
 import { formatNumber } from "@/lib/format";
 import { localePath, template } from "@/lib/locale";
-import type { BrandStat, FaqItem, HomeData, Locale, ServiceItem, UiData, VehicleSummary } from "@/types";
+import type { BrandStat, FaqItem, HomeData, Locale, PartSummary, ServiceItem, UiData, VehicleSummary } from "@/types";
 
 interface Base {
   locale: Locale;
@@ -74,7 +75,7 @@ export function FeaturedSection({
     <section className="py-20 sm:py-28">
       <Container>
         <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
-          <SectionHeading eyebrow={data.eyebrow} title={data.title} description={data.description} />
+          <SectionHeading eyebrow={data.eyebrow} title={data.title} description={data.description} aos="fade-up" />
           <Link
             href={localePath(locale, "/vehicles")}
             className="inline-flex items-center gap-2 text-sm font-bold text-navy underline-offset-4 hover:text-racing-dark hover:underline"
@@ -93,10 +94,10 @@ export function WhySection({ locale, data }: Base & { data: HomeData["why"] }) {
   return (
     <section className="border-y border-line bg-paper py-20 sm:py-28">
       <Container>
-        <SectionHeading eyebrow={data.eyebrow} title={data.title} description={data.description} />
+        <SectionHeading eyebrow={data.eyebrow} title={data.title} description={data.description} aos="fade-up" />
         <ul className="mt-14 grid gap-px overflow-hidden rounded-lg border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
           {data.items.map((item, index) => (
-            <li key={item.title} className="bg-white p-8">
+            <li key={item.title} className="bg-white p-8" data-aos="fade-up" data-aos-delay={index * 100}>
               <div className="flex items-center justify-between">
                 <span className="text-navy">
                   <Icon name={item.icon} className="size-7" />
@@ -125,7 +126,7 @@ export function ServicesSection({
     <section className="py-20 sm:py-28">
       <Container>
         <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
-          <SectionHeading eyebrow={data.eyebrow} title={data.title} description={data.description} />
+          <SectionHeading eyebrow={data.eyebrow} title={data.title} description={data.description} aos="fade-up" />
           <Link
             href={localePath(locale, "/services")}
             className="inline-flex items-center gap-2 text-sm font-bold text-navy underline-offset-4 hover:text-racing-dark hover:underline"
@@ -136,7 +137,7 @@ export function ServicesSection({
         </div>
         <ul className="mt-12 grid gap-6 md:grid-cols-3">
           {services.map((service, index) => (
-            <li key={service.id}>
+            <li key={service.id} data-aos="fade-up" data-aos-delay={index * 100}>
               <ServiceCard service={service} index={index} locale={locale} showPoints={false} />
             </li>
           ))}
@@ -150,10 +151,10 @@ export function BrandsSection({ locale, data, brands }: Base & { data: HomeData[
   return (
     <section className="border-t border-line py-20 sm:py-24">
       <Container>
-        <SectionHeading eyebrow={data.eyebrow} title={data.title} description={data.description} />
+        <SectionHeading eyebrow={data.eyebrow} title={data.title} description={data.description} aos="fade-up" />
         <ul className="mt-12 grid grid-cols-2 gap-px overflow-hidden rounded-lg border border-line bg-line sm:grid-cols-4">
-          {brands.map((brand) => (
-            <li key={brand.brand} className="bg-white">
+          {brands.map((brand, index) => (
+            <li key={brand.brand} className="bg-white" data-aos="fade-up" data-aos-delay={index * 50}>
               <Link
                 href={`${localePath(locale, "/vehicles")}?brand=${encodeURIComponent(brand.brand)}`}
                 className="group flex h-full flex-col justify-between gap-6 p-6 transition-colors hover:bg-navy hover:text-white focus-visible:outline-offset-[-3px]"
@@ -175,10 +176,10 @@ export function TrustSection({ locale, data }: Base & { data: HomeData["trust"] 
   return (
     <section className="on-dark bg-navy py-20 text-white sm:py-28">
       <Container>
-        <SectionHeading dark eyebrow={data.eyebrow} title={data.title} description={data.description} />
+        <SectionHeading dark eyebrow={data.eyebrow} title={data.title} description={data.description} aos="fade-up" />
         <ol className="mt-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
           {data.steps.map((step, index) => (
-            <li key={step.title} className="border-t border-white/20 pt-6">
+            <li key={step.title} className="border-t border-white/20 pt-6" data-aos="fade-up" data-aos-delay={index * 100}>
               <span className="text-sm font-bold tabular-nums text-racing">{stepNumber(index, locale)}</span>
               <h3 className="mt-4 text-xl font-extrabold tracking-tight">{step.title}</h3>
               <p className="mt-3 leading-relaxed text-white/70">{step.description}</p>
@@ -195,20 +196,20 @@ export function PromoSection({ locale, data }: Base & { data: HomeData["promo"] 
   return (
     <section className="py-20 sm:py-28">
       <Container className="grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
-        <div className="relative aspect-[4/3] overflow-hidden rounded-lg bg-steel lg:aspect-[5/4]">
+        <div className="relative aspect-[4/3] overflow-hidden rounded-lg bg-steel lg:aspect-[5/4]" data-aos="fade-right" data-aos-delay={100}>
           <SafeImage src={data.image.src} alt={data.image.alt} sizes="(min-width: 1024px) 50vw, 100vw" />
         </div>
-        <div>
-          <SectionHeading eyebrow={data.eyebrow} title={data.title} description={data.description} />
+        <div data-aos="fade-left" data-aos-delay={200}>
+          <SectionHeading eyebrow={data.eyebrow} title={data.title} description={data.description} aos="fade-up" />
           <ul className="mt-8 grid gap-3 sm:grid-cols-2">
-            {data.points.map((point) => (
-              <li key={point} className="flex items-start gap-3 border-t border-line pt-3 text-charcoal">
+            {data.points.map((point, index) => (
+              <li key={point} className="flex items-start gap-3 border-t border-line pt-3 text-charcoal" data-aos="fade-up" data-aos-delay={index * 100}>
                 <Check aria-hidden="true" className="mt-0.5 size-5 shrink-0 text-racing-dark" />
                 {point}
               </li>
             ))}
           </ul>
-          <div className="mt-10">
+          <div className="mt-10" data-aos="fade-up" data-aos-delay={300}>
             <PrimaryButton locale={locale} href={data.cta.href} arrow>
               {data.cta.label}
             </PrimaryButton>
@@ -228,8 +229,8 @@ export function FaqPreviewSection({
   return (
     <section className="border-t border-line bg-paper py-20 sm:py-28">
       <Container className="grid gap-12 lg:grid-cols-[1fr_1.4fr] lg:gap-20">
-        <div>
-          <SectionHeading eyebrow={data.eyebrow} title={data.title} description={data.description} />
+        <div data-aos="fade-up">
+          <SectionHeading eyebrow={data.eyebrow} title={data.title} description={data.description} aos="fade-up" />
           <Link
             href={localePath(locale, "/faq")}
             className="mt-8 inline-flex items-center gap-2 text-sm font-bold text-navy underline-offset-4 hover:text-racing-dark hover:underline"
@@ -238,7 +239,40 @@ export function FaqPreviewSection({
             <ArrowRight aria-hidden="true" className="size-4" />
           </Link>
         </div>
-        <FAQAccordion items={items} idPrefix="home-faq" defaultOpen={[0]} />
+        <div data-aos="fade-up" data-aos-delay={100}>
+          <FAQAccordion items={items} idPrefix="home-faq" defaultOpen={[0]} />
+        </div>
+      </Container>
+    </section>
+  );
+}
+
+export function PartsSection({
+  locale,
+  ui,
+  data,
+  parts,
+}: Base & { ui: UiData; data: HomeData["parts"]; parts: PartSummary[] }) {
+  return (
+    <section className="py-20 sm:py-28">
+      <Container>
+        <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
+          <SectionHeading eyebrow={data.eyebrow} title={data.title} description={data.description} aos="fade-up" />
+          <Link
+            href={localePath(locale, "/parts")}
+            className="inline-flex items-center gap-2 text-sm font-bold text-navy underline-offset-4 hover:text-racing-dark hover:underline"
+          >
+            {ui.cta.viewAllParts}
+            <ArrowRight aria-hidden="true" className="size-4" />
+          </Link>
+        </div>
+        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          {parts.map((part, idx) => (
+            <div key={part.slug} data-aos="fade-up" data-aos-delay={idx * 100}>
+              <PartCard part={part} priority={idx < 4} />
+            </div>
+          ))}
+        </div>
       </Container>
     </section>
   );

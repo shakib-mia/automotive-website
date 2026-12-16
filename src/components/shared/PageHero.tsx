@@ -11,12 +11,14 @@ interface PageHeroProps {
   description?: string;
   crumbs: { label: string; href?: string }[];
   children?: ReactNode;
+  aos?: string;
+  aosDelay?: number;
 }
 
 /** Dark editorial page header used by every inner page. */
-export function PageHero({ locale, ui, eyebrow, title, description, crumbs, children }: PageHeroProps) {
+export function PageHero({ locale, ui, eyebrow, title, description, crumbs, children, aos = "fade-up", aosDelay = 0 }: PageHeroProps) {
   return (
-    <section className="on-dark border-b border-white/10 bg-navy text-white">
+    <section className="on-dark border-b border-white/10 bg-navy text-white" data-aos={aos} data-aos-delay={aosDelay}>
       <Container className="py-12 sm:py-16 lg:py-20">
         <Breadcrumbs
           locale={locale}

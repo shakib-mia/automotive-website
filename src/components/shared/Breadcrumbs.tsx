@@ -16,12 +16,14 @@ interface BreadcrumbsProps {
   homeLabel: string;
   items: Crumb[];
   dark?: boolean;
+  aos?: string;
+  aosDelay?: number;
 }
 
-export function Breadcrumbs({ locale, label, homeLabel, items, dark }: BreadcrumbsProps) {
+export function Breadcrumbs({ locale, label, homeLabel, items, dark, aos = "fade-up", aosDelay = 0 }: BreadcrumbsProps) {
   const all: Crumb[] = [{ label: homeLabel, href: "/" }, ...items];
   return (
-    <nav aria-label={label} className={cn("text-sm", dark ? "text-white/70" : "text-muted")}>
+    <nav aria-label={label} className={cn("text-sm", dark ? "text-white/70" : "text-muted")} data-aos={aos} data-aos-delay={aosDelay}>
       <ol className="flex flex-wrap items-center gap-1.5">
         {all.map((item, index) => {
           const last = index === all.length - 1;

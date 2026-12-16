@@ -4,6 +4,8 @@
   "/[locale]/contact/page": "/[locale]/contact",
   "/[locale]/faq/page": "/[locale]/faq",
   "/[locale]/page": "/[locale]",
+  "/[locale]/parts/[slug]/page": "/[locale]/parts/[slug]",
+  "/[locale]/parts/page": "/[locale]/parts",
   "/[locale]/privacy-policy/page": "/[locale]/privacy-policy",
   "/[locale]/services/page": "/[locale]/services",
   "/[locale]/terms/page": "/[locale]/terms",
@@ -11,5 +13,6 @@
   "/[locale]/vehicles/page": "/[locale]/vehicles",
   "/_global-error/page": "/_global-error",
   "/_not-found/page": "/_not-found",
-  "/api/health/route": "/api/health"
+  "/api/health/route": "/api/health",
+  "/api/parts/inquiry/route": "/api/parts/inquiry"
 }

@@ -60,12 +60,13 @@ export default async function VehicleDetailPage({ params }: Props) {
             label={ui.breadcrumbs.label}
             homeLabel={ui.breadcrumbs.home}
             items={[{ label: copy.page.eyebrow, href: "/vehicles" }, { label: summary.title }]}
+            aos="fade-up"
           />
         </Container>
       </section>
 
       <Container className="py-10 sm:py-14">
-        <header className="mb-8 max-w-3xl">
+        <header className="mb-8 max-w-3xl" data-aos="fade-up" data-aos-delay={100}>
           <p className="flex flex-wrap items-center gap-3 text-xs font-bold uppercase tracking-[0.18em] text-racing-dark">
             <span aria-hidden="true" className="h-px w-8 bg-racing" />
             {summary.brandLabel} · {summary.model}
@@ -82,7 +83,7 @@ export default async function VehicleDetailPage({ params }: Props) {
 
         <div className="grid gap-10 lg:grid-cols-[1fr_22rem] lg:gap-14">
           <div className="min-w-0 space-y-12">
-            <div>
+            <div data-aos="fade-up" data-aos-delay={200}>
               <VehicleGallery
                 images={detail.images}
                 copy={{
@@ -94,10 +95,12 @@ export default async function VehicleDetailPage({ params }: Props) {
               />
               <p className="mt-3 text-sm text-muted">{copy.detail.imageNotice}</p>
             </div>
-            <VehicleSpecifications detail={detail} copy={copy.detail} />
+            <div data-aos="fade-up" data-aos-delay={300}>
+              <VehicleSpecifications detail={detail} copy={copy.detail} />
+            </div>
           </div>
 
-          <div className="space-y-5">
+          <div className="space-y-5" data-aos="fade-up" data-aos-delay={400}>
             <VehicleInquiry
               locale={locale}
               slug={slug}

@@ -3,6 +3,8 @@ import type { ReactNode } from "react";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { LocaleProvider } from "@/components/shared/LocaleProvider";
+import { ScrollAnimations } from "@/components/shared/ScrollAnimations";
+import { SmoothScroll } from "@/components/shared/SmoothScroll";
 import { getDictionary, siteConfig } from "@/lib/data";
 import { LOCALES } from "@/lib/locale";
 import { resolveLocale } from "@/lib/params";
@@ -40,6 +42,8 @@ export default async function LocaleLayout({ children, params }: LayoutProps) {
   return (
     <html lang={locale}>
       <body className="flex min-h-screen flex-col">
+        <SmoothScroll />
+        <ScrollAnimations />
         <LocaleProvider locale={locale} ui={ui}>
           <a
             href="#main"

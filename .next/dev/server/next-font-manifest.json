@@ -1,6 +1,12 @@
 {
   "app": {
-    "[project]/src/app/[locale]/contact/page": []
+    "[project]/src/app/[locale]/about/page": [],
+    "[project]/src/app/[locale]/contact/page": [],
+    "[project]/src/app/[locale]/page": [],
+    "[project]/src/app/[locale]/parts/[slug]/page": [],
+    "[project]/src/app/[locale]/parts/page": [],
+    "[project]/src/app/[locale]/vehicles/[slug]/page": [],
+    "[project]/src/app/[locale]/vehicles/page": []
   },
   "appUsingSizeAdjust": true,
   "pages": {},

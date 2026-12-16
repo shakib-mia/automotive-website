@@ -7,9 +7,9 @@
     "static/chunks/0cz1d0mv5g_q7.js"
   ],
   "lowPriorityFiles": [
-    "static/iSJsdulKBbyPs5eF9U6sD/_buildManifest.js",
-    "static/iSJsdulKBbyPs5eF9U6sD/_ssgManifest.js",
-    "static/iSJsdulKBbyPs5eF9U6sD/_clientMiddlewareManifest.js"
+    "static/zF8zV8VVbktwIsLVps-ra/_buildManifest.js",
+    "static/zF8zV8VVbktwIsLVps-ra/_ssgManifest.js",
+    "static/zF8zV8VVbktwIsLVps-ra/_clientMiddlewareManifest.js"
   ],
   "rootMainFiles": [
     "static/chunks/1oyrxi90x4jw8.js",
@@ -87,6 +87,28 @@
       ]
     },
     "/[locale]/faq/page": {
+      "otherChunks": [
+        "static/chunks/1oyrxi90x4jw8.js",
+        "static/chunks/2mq-pu4_mzyzw.js",
+        "static/chunks/2kditb2q_1a8m.js",
+        "static/chunks/1gyf99v0xm-hn.js"
+      ],
+      "runtimeModuleIds": [
+        94553
+      ]
+    },
+    "/[locale]/parts/page": {
+      "otherChunks": [
+        "static/chunks/1oyrxi90x4jw8.js",
+        "static/chunks/2mq-pu4_mzyzw.js",
+        "static/chunks/2kditb2q_1a8m.js",
+        "static/chunks/1gyf99v0xm-hn.js"
+      ],
+      "runtimeModuleIds": [
+        94553
+      ]
+    },
+    "/[locale]/parts/[slug]/page": {
       "otherChunks": [
         "static/chunks/1oyrxi90x4jw8.js",
         "static/chunks/2mq-pu4_mzyzw.js",

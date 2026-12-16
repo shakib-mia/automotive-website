@@ -6,11 +6,13 @@ interface SectionHeadingProps {
   description?: string;
   dark?: boolean;
   className?: string;
+  aos?: string;
+  aosDelay?: number;
 }
 
-export function SectionHeading({ eyebrow, title, description, dark, className }: SectionHeadingProps) {
+export function SectionHeading({ eyebrow, title, description, dark, className, aos = "fade-up", aosDelay = 0 }: SectionHeadingProps) {
   return (
-    <div className={cn("max-w-2xl", className)}>
+    <div className={cn("max-w-2xl", className)} data-aos={aos} data-aos-delay={aosDelay}>
       {eyebrow ? (
         <p className="mb-4 flex items-center gap-3 text-xs font-bold uppercase tracking-[0.18em] text-racing-dark">
           <span aria-hidden="true" className="h-px w-8 bg-racing" />
