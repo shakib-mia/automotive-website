@@ -3,6 +3,10 @@
   "routes": {
     "/en": {},
     "/bn": {},
+    "/en/vehicles": {},
+    "/bn/vehicles": {},
+    "/en/about": {},
+    "/bn/about": {},
     "/en/vehicles/toyota-corolla-axio-2021": {},
     "/en/vehicles/honda-civic-2019": {},
     "/en/vehicles/honda-vezel-hybrid-2020": {},
@@ -33,12 +37,6 @@
     "/bn/vehicles/honda-grace-hybrid-2019": {},
     "/bn/vehicles/mitsubishi-pajero-sport-2020": {},
     "/bn/vehicles/toyota-corolla-cross-2023": {},
-    "/en/contact": {},
-    "/bn/contact": {},
-    "/en/about": {},
-    "/bn/about": {},
-    "/en/vehicles": {},
-    "/bn/vehicles": {},
     "/en/parts": {},
     "/bn/parts": {},
     "/en/parts/toyota-corolla-brake-pads-front": {},
@@ -60,7 +58,13 @@
     "/bn/parts/toyota-corolla-shock-absorber-rear": {},
     "/bn/parts/suzuki-swift-battery": {},
     "/bn/parts/mercedes-benz-brake-disc-front": {},
-    "/bn/parts/kia-picanto-cabin-filter": {}
+    "/bn/parts/kia-picanto-cabin-filter": {},
+    "/en/services": {},
+    "/bn/services": {},
+    "/en/faq": {},
+    "/bn/faq": {},
+    "/en/contact": {},
+    "/bn/contact": {}
   },
   "dynamicRoutes": {
     "/[locale]": {
@@ -72,22 +76,13 @@
       "routeRegex": "^\\/([^/]+?)(?:\\/)?$",
       "allowHeader": []
     },
-    "/[locale]/vehicles/[slug]": {
+    "/[locale]/vehicles": {
       "dataRoute": null,
       "dataRouteRegex": null,
       "fallback": null,
       "fallbackRevalidate": false,
-      "fallbackSourceRoute": "/[locale]/vehicles/[slug]",
-      "routeRegex": "^\\/([^/]+?)\\/vehicles\\/([^/]+?)(?:\\/)?$",
-      "allowHeader": []
-    },
-    "/[locale]/contact": {
-      "dataRoute": null,
-      "dataRouteRegex": null,
-      "fallback": null,
-      "fallbackRevalidate": false,
-      "fallbackSourceRoute": "/[locale]/contact",
-      "routeRegex": "^\\/([^/]+?)\\/contact(?:\\/)?$",
+      "fallbackSourceRoute": "/[locale]/vehicles",
+      "routeRegex": "^\\/([^/]+?)\\/vehicles(?:\\/)?$",
       "allowHeader": []
     },
     "/[locale]/about": {
@@ -99,13 +94,13 @@
       "routeRegex": "^\\/([^/]+?)\\/about(?:\\/)?$",
       "allowHeader": []
     },
-    "/[locale]/vehicles": {
+    "/[locale]/vehicles/[slug]": {
       "dataRoute": null,
       "dataRouteRegex": null,
       "fallback": null,
       "fallbackRevalidate": false,
-      "fallbackSourceRoute": "/[locale]/vehicles",
-      "routeRegex": "^\\/([^/]+?)\\/vehicles(?:\\/)?$",
+      "fallbackSourceRoute": "/[locale]/vehicles/[slug]",
+      "routeRegex": "^\\/([^/]+?)\\/vehicles\\/([^/]+?)(?:\\/)?$",
       "allowHeader": []
     },
     "/[locale]/parts": {
@@ -124,6 +119,33 @@
       "fallbackRevalidate": false,
       "fallbackSourceRoute": "/[locale]/parts/[slug]",
       "routeRegex": "^\\/([^/]+?)\\/parts\\/([^/]+?)(?:\\/)?$",
+      "allowHeader": []
+    },
+    "/[locale]/services": {
+      "dataRoute": null,
+      "dataRouteRegex": null,
+      "fallback": null,
+      "fallbackRevalidate": false,
+      "fallbackSourceRoute": "/[locale]/services",
+      "routeRegex": "^\\/([^/]+?)\\/services(?:\\/)?$",
+      "allowHeader": []
+    },
+    "/[locale]/faq": {
+      "dataRoute": null,
+      "dataRouteRegex": null,
+      "fallback": null,
+      "fallbackRevalidate": false,
+      "fallbackSourceRoute": "/[locale]/faq",
+      "routeRegex": "^\\/([^/]+?)\\/faq(?:\\/)?$",
+      "allowHeader": []
+    },
+    "/[locale]/contact": {
+      "dataRoute": null,
+      "dataRouteRegex": null,
+      "fallback": null,
+      "fallbackRevalidate": false,
+      "fallbackSourceRoute": "/[locale]/contact",
+      "routeRegex": "^\\/([^/]+?)\\/contact(?:\\/)?$",
       "allowHeader": []
     }
   },

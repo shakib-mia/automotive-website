@@ -470,7 +470,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$
 ;
 ;
 ;
-function Breadcrumbs({ locale, label, homeLabel, items, dark }) {
+function Breadcrumbs({ locale, label, homeLabel, items, dark, aos = "fade-up", aosDelay = 0 }) {
     const all = [
         {
             label: homeLabel,
@@ -481,6 +481,8 @@ function Breadcrumbs({ locale, label, homeLabel, items, dark }) {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("nav", {
         "aria-label": label,
         className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["cn"])("text-sm", dark ? "text-white/70" : "text-muted"),
+        "data-aos": aos,
+        "data-aos-delay": aosDelay,
         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("ol", {
             className: "flex flex-wrap items-center gap-1.5",
             children: all.map((item, index)=>{
@@ -494,7 +496,7 @@ function Breadcrumbs({ locale, label, homeLabel, items, dark }) {
                                 children: item.label
                             }, void 0, false, {
                                 fileName: "[project]/src/components/shared/Breadcrumbs.tsx",
-                                lineNumber: 32,
+                                lineNumber: 34,
                                 columnNumber: 19
                             }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                 "aria-current": last ? "page" : undefined,
@@ -502,12 +504,12 @@ function Breadcrumbs({ locale, label, homeLabel, items, dark }) {
                                 children: item.label
                             }, void 0, false, {
                                 fileName: "[project]/src/components/shared/Breadcrumbs.tsx",
-                                lineNumber: 36,
+                                lineNumber: 38,
                                 columnNumber: 19
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/components/shared/Breadcrumbs.tsx",
-                            lineNumber: 30,
+                            lineNumber: 32,
                             columnNumber: 15
                         }, this),
                         !last ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$chevron$2d$right$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__default__as__ChevronRight$3e$__["ChevronRight"], {
@@ -515,24 +517,24 @@ function Breadcrumbs({ locale, label, homeLabel, items, dark }) {
                             className: "size-3.5 opacity-60"
                         }, void 0, false, {
                             fileName: "[project]/src/components/shared/Breadcrumbs.tsx",
-                            lineNumber: 41,
+                            lineNumber: 43,
                             columnNumber: 24
                         }, this) : null
                     ]
                 }, `${item.label}-${index}`, true, {
                     fileName: "[project]/src/components/shared/Breadcrumbs.tsx",
-                    lineNumber: 29,
+                    lineNumber: 31,
                     columnNumber: 13
                 }, this);
             })
         }, void 0, false, {
             fileName: "[project]/src/components/shared/Breadcrumbs.tsx",
-            lineNumber: 25,
+            lineNumber: 27,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/src/components/shared/Breadcrumbs.tsx",
-        lineNumber: 24,
+        lineNumber: 26,
         columnNumber: 5
     }, this);
 }
@@ -590,9 +592,11 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$shared$
 ;
 ;
 ;
-function PageHero({ locale, ui, eyebrow, title, description, crumbs, children }) {
+function PageHero({ locale, ui, eyebrow, title, description, crumbs, children, aos = "fade-up", aosDelay = 0 }) {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
         className: "on-dark border-b border-white/10 bg-navy text-white",
+        "data-aos": aos,
+        "data-aos-delay": aosDelay,
         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$shared$2f$Container$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["Container"], {
             className: "py-12 sm:py-16 lg:py-20",
             children: [
@@ -604,7 +608,7 @@ function PageHero({ locale, ui, eyebrow, title, description, crumbs, children })
                     dark: true
                 }, void 0, false, {
                     fileName: "[project]/src/components/shared/PageHero.tsx",
-                    lineNumber: 21,
+                    lineNumber: 23,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -615,14 +619,14 @@ function PageHero({ locale, ui, eyebrow, title, description, crumbs, children })
                             className: "h-px w-8 bg-racing"
                         }, void 0, false, {
                             fileName: "[project]/src/components/shared/PageHero.tsx",
-                            lineNumber: 29,
+                            lineNumber: 31,
                             columnNumber: 11
                         }, this),
                         eyebrow
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/shared/PageHero.tsx",
-                    lineNumber: 28,
+                    lineNumber: 30,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
@@ -630,7 +634,7 @@ function PageHero({ locale, ui, eyebrow, title, description, crumbs, children })
                     children: title
                 }, void 0, false, {
                     fileName: "[project]/src/components/shared/PageHero.tsx",
-                    lineNumber: 32,
+                    lineNumber: 34,
                     columnNumber: 9
                 }, this),
                 description ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -638,19 +642,19 @@ function PageHero({ locale, ui, eyebrow, title, description, crumbs, children })
                     children: description
                 }, void 0, false, {
                     fileName: "[project]/src/components/shared/PageHero.tsx",
-                    lineNumber: 36,
+                    lineNumber: 38,
                     columnNumber: 11
                 }, this) : null,
                 children
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/shared/PageHero.tsx",
-            lineNumber: 20,
+            lineNumber: 22,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/src/components/shared/PageHero.tsx",
-        lineNumber: 19,
+        lineNumber: 21,
         columnNumber: 5
     }, this);
 }

@@ -91,7 +91,8 @@ async function VehicleDetailPage({ params }) {
                             {
                                 label: summary.title
                             }
-                        ]
+                        ],
+                        aos: "fade-up"
                     }, void 0, false, {
                         fileName: "[project]/src/app/[locale]/vehicles/[slug]/page.tsx",
                         lineNumber: 58,
@@ -112,6 +113,8 @@ async function VehicleDetailPage({ params }) {
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("header", {
                         className: "mb-8 max-w-3xl",
+                        "data-aos": "fade-up",
+                        "data-aos-delay": 100,
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                 className: "flex flex-wrap items-center gap-3 text-xs font-bold uppercase tracking-[0.18em] text-racing-dark",
@@ -121,7 +124,7 @@ async function VehicleDetailPage({ params }) {
                                         className: "h-px w-8 bg-racing"
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/[locale]/vehicles/[slug]/page.tsx",
-                                        lineNumber: 70,
+                                        lineNumber: 71,
                                         columnNumber: 13
                                     }, this),
                                     summary.brandLabel,
@@ -132,13 +135,13 @@ async function VehicleDetailPage({ params }) {
                                         children: ui.common.featured
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/[locale]/vehicles/[slug]/page.tsx",
-                                        lineNumber: 73,
+                                        lineNumber: 74,
                                         columnNumber: 15
                                     }, this) : null
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/app/[locale]/vehicles/[slug]/page.tsx",
-                                lineNumber: 69,
+                                lineNumber: 70,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
@@ -151,19 +154,19 @@ async function VehicleDetailPage({ params }) {
                                         children: summary.yearLabel
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/[locale]/vehicles/[slug]/page.tsx",
-                                        lineNumber: 79,
+                                        lineNumber: 80,
                                         columnNumber: 29
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/app/[locale]/vehicles/[slug]/page.tsx",
-                                lineNumber: 78,
+                                lineNumber: 79,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/app/[locale]/vehicles/[slug]/page.tsx",
-                        lineNumber: 68,
+                        lineNumber: 69,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -173,6 +176,8 @@ async function VehicleDetailPage({ params }) {
                                 className: "min-w-0 space-y-12",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        "data-aos": "fade-up",
+                                        "data-aos-delay": 200,
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$vehicles$2f$VehicleGallery$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["VehicleGallery"], {
                                                 images: detail.images,
@@ -184,7 +189,7 @@ async function VehicleDetailPage({ params }) {
                                                 }
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/[locale]/vehicles/[slug]/page.tsx",
-                                                lineNumber: 86,
+                                                lineNumber: 87,
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -192,31 +197,41 @@ async function VehicleDetailPage({ params }) {
                                                 children: copy.detail.imageNotice
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/[locale]/vehicles/[slug]/page.tsx",
-                                                lineNumber: 95,
+                                                lineNumber: 96,
                                                 columnNumber: 15
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/app/[locale]/vehicles/[slug]/page.tsx",
-                                        lineNumber: 85,
+                                        lineNumber: 86,
                                         columnNumber: 13
                                     }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$vehicles$2f$VehicleSpecifications$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["VehicleSpecifications"], {
-                                        detail: detail,
-                                        copy: copy.detail
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        "data-aos": "fade-up",
+                                        "data-aos-delay": 300,
+                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$vehicles$2f$VehicleSpecifications$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["VehicleSpecifications"], {
+                                            detail: detail,
+                                            copy: copy.detail
+                                        }, void 0, false, {
+                                            fileName: "[project]/src/app/[locale]/vehicles/[slug]/page.tsx",
+                                            lineNumber: 99,
+                                            columnNumber: 15
+                                        }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/[locale]/vehicles/[slug]/page.tsx",
-                                        lineNumber: 97,
+                                        lineNumber: 98,
                                         columnNumber: 13
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/app/[locale]/vehicles/[slug]/page.tsx",
-                                lineNumber: 84,
+                                lineNumber: 85,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                 className: "space-y-5",
+                                "data-aos": "fade-up",
+                                "data-aos-delay": 400,
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$vehicles$2f$VehicleInquiry$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["VehicleInquiry"], {
                                         locale: locale,
@@ -228,7 +243,7 @@ async function VehicleDetailPage({ params }) {
                                         whatsappPlaceholder: ui.common.configNotice
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/[locale]/vehicles/[slug]/page.tsx",
-                                        lineNumber: 101,
+                                        lineNumber: 104,
                                         columnNumber: 13
                                     }, this),
                                     summary.sample ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$shared$2f$Notice$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["Notice"], {
@@ -236,25 +251,25 @@ async function VehicleDetailPage({ params }) {
                                         children: copy.detail.sampleNotice
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/[locale]/vehicles/[slug]/page.tsx",
-                                        lineNumber: 110,
+                                        lineNumber: 113,
                                         columnNumber: 31
                                     }, this) : null
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/app/[locale]/vehicles/[slug]/page.tsx",
-                                lineNumber: 100,
+                                lineNumber: 103,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/app/[locale]/vehicles/[slug]/page.tsx",
-                        lineNumber: 83,
+                        lineNumber: 84,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/[locale]/vehicles/[slug]/page.tsx",
-                lineNumber: 67,
+                lineNumber: 68,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$vehicles$2f$RelatedVehicles$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["RelatedVehicles"], {
@@ -263,7 +278,7 @@ async function VehicleDetailPage({ params }) {
                 description: copy.detail.relatedDescription
             }, void 0, false, {
                 fileName: "[project]/src/app/[locale]/vehicles/[slug]/page.tsx",
-                lineNumber: 115,
+                lineNumber: 118,
                 columnNumber: 7
             }, this)
         ]
@@ -292,7 +307,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$
 ;
 ;
 ;
-function Breadcrumbs({ locale, label, homeLabel, items, dark }) {
+function Breadcrumbs({ locale, label, homeLabel, items, dark, aos = "fade-up", aosDelay = 0 }) {
     const all = [
         {
             label: homeLabel,
@@ -303,6 +318,8 @@ function Breadcrumbs({ locale, label, homeLabel, items, dark }) {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("nav", {
         "aria-label": label,
         className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["cn"])("text-sm", dark ? "text-white/70" : "text-muted"),
+        "data-aos": aos,
+        "data-aos-delay": aosDelay,
         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("ol", {
             className: "flex flex-wrap items-center gap-1.5",
             children: all.map((item, index)=>{
@@ -316,7 +333,7 @@ function Breadcrumbs({ locale, label, homeLabel, items, dark }) {
                                 children: item.label
                             }, void 0, false, {
                                 fileName: "[project]/src/components/shared/Breadcrumbs.tsx",
-                                lineNumber: 32,
+                                lineNumber: 34,
                                 columnNumber: 19
                             }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                 "aria-current": last ? "page" : undefined,
@@ -324,12 +341,12 @@ function Breadcrumbs({ locale, label, homeLabel, items, dark }) {
                                 children: item.label
                             }, void 0, false, {
                                 fileName: "[project]/src/components/shared/Breadcrumbs.tsx",
-                                lineNumber: 36,
+                                lineNumber: 38,
                                 columnNumber: 19
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/components/shared/Breadcrumbs.tsx",
-                            lineNumber: 30,
+                            lineNumber: 32,
                             columnNumber: 15
                         }, this),
                         !last ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$chevron$2d$right$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__default__as__ChevronRight$3e$__["ChevronRight"], {
@@ -337,24 +354,24 @@ function Breadcrumbs({ locale, label, homeLabel, items, dark }) {
                             className: "size-3.5 opacity-60"
                         }, void 0, false, {
                             fileName: "[project]/src/components/shared/Breadcrumbs.tsx",
-                            lineNumber: 41,
+                            lineNumber: 43,
                             columnNumber: 24
                         }, this) : null
                     ]
                 }, `${item.label}-${index}`, true, {
                     fileName: "[project]/src/components/shared/Breadcrumbs.tsx",
-                    lineNumber: 29,
+                    lineNumber: 31,
                     columnNumber: 13
                 }, this);
             })
         }, void 0, false, {
             fileName: "[project]/src/components/shared/Breadcrumbs.tsx",
-            lineNumber: 25,
+            lineNumber: 27,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/src/components/shared/Breadcrumbs.tsx",
-        lineNumber: 24,
+        lineNumber: 26,
         columnNumber: 5
     }, this);
 }
@@ -410,9 +427,11 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/lib/utils.ts [app-rsc] (ecmascript)");
 ;
 ;
-function SectionHeading({ eyebrow, title, description, dark, className }) {
+function SectionHeading({ eyebrow, title, description, dark, className, aos = "fade-up", aosDelay = 0 }) {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
         className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["cn"])("max-w-2xl", className),
+        "data-aos": aos,
+        "data-aos-delay": aosDelay,
         children: [
             eyebrow ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                 className: "mb-4 flex items-center gap-3 text-xs font-bold uppercase tracking-[0.18em] text-racing-dark",
@@ -422,7 +441,7 @@ function SectionHeading({ eyebrow, title, description, dark, className }) {
                         className: "h-px w-8 bg-racing"
                     }, void 0, false, {
                         fileName: "[project]/src/components/shared/SectionHeading.tsx",
-                        lineNumber: 16,
+                        lineNumber: 18,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -430,13 +449,13 @@ function SectionHeading({ eyebrow, title, description, dark, className }) {
                         children: eyebrow
                     }, void 0, false, {
                         fileName: "[project]/src/components/shared/SectionHeading.tsx",
-                        lineNumber: 17,
+                        lineNumber: 19,
                         columnNumber: 11
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/shared/SectionHeading.tsx",
-                lineNumber: 15,
+                lineNumber: 17,
                 columnNumber: 9
             }, this) : null,
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
@@ -444,7 +463,7 @@ function SectionHeading({ eyebrow, title, description, dark, className }) {
                 children: title
             }, void 0, false, {
                 fileName: "[project]/src/components/shared/SectionHeading.tsx",
-                lineNumber: 20,
+                lineNumber: 22,
                 columnNumber: 7
             }, this),
             description ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -452,13 +471,13 @@ function SectionHeading({ eyebrow, title, description, dark, className }) {
                 children: description
             }, void 0, false, {
                 fileName: "[project]/src/components/shared/SectionHeading.tsx",
-                lineNumber: 29,
+                lineNumber: 31,
                 columnNumber: 9
             }, this) : null
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/shared/SectionHeading.tsx",
-        lineNumber: 13,
+        lineNumber: 15,
         columnNumber: 5
     }, this);
 }
